@@ -18,7 +18,7 @@
 - **Drei Varianten** – Light (minimal), Standard (voll) und OC (alles aus Light/Standard plus Overclocking-Tools)
 - **Vollständiges CFW-Setup** – Sofort einsatzbereit mit Atmosphere, Hekate und wichtigen Tools
 - **Ultrahand** – Overlay-Menü und Package-System (OmniNX Downloader, Alchemist, Package Manager und weitere)
-- **Vorinstallierte Payloads** – u. a. APL (Recovery), Lockpick RCM und Pro, TegraExplorer, [modchip_toolbox](https://github.com/DefenderOfHyrule/modchip-toolbox), OmniNX Installer
+- **Vorinstallierte Payloads** – u. a. RepairNX (Recovery, vormals APL), Lockpick RCM und Pro, TegraExplorer, [modchip_toolbox](https://github.com/DefenderOfHyrule/modchip-toolbox), OmniNX Installer
 - **Sicherheit und Patches** – sys-patch, DNS-MitM (Nintendo-Server standardmäßig blockiert)
 - **sys-ticon (Standard und OC)** – Home-Menü: eigene Icons, Titel, Herausgeber und Versionsanzeige ([sys-ticon](https://github.com/masagrator/sys-ticon))
 
@@ -113,7 +113,7 @@ Klicke zum Aufklappen.
 In jeder Variante enthalten, aber nicht in der Tabelle oben aufgeführt:
 
 - **[Atmosphere](https://github.com/Atmosphere-NX/Atmosphere)**, **[Hekate](https://github.com/CTCaer/hekate)** / Nyx, **[sys-patch](https://github.com/borntohonk/sys-patch)**, **[Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay)**
-- Payloads: **[APL](https://git.niklascfw.de/OmniNX/AllgemeinerProblemLoeser)**, Lockpick RCM, **[Lockpick RCM Pro](https://github.com/sthetix/Lockpick_RCM_Pro)**, TegraExplorer, **[modchip_toolbox](https://github.com/DefenderOfHyrule/modchip-toolbox)**, **[OmniNX Installer](https://git.niklascfw.de/OmniNX/OmniNX-Installer-Payload)**
+- Payloads: **[RepairNX](https://git.niklascfw.de/OmniNX/RepairNX)**, Lockpick RCM, **[Lockpick RCM Pro](https://github.com/sthetix/Lockpick_RCM_Pro)**, TegraExplorer, **[modchip_toolbox](https://github.com/DefenderOfHyrule/modchip-toolbox)**, **[OmniNX Installer](https://git.niklascfw.de/OmniNX/OmniNX-Installer-Payload)**
 - DNS-MitM (Hosts), USB 3.0 Force, OmniNX Sphaira-Theme, Boot-Logos, HorizonOS-Logo-Patch, **[MasterVolume](https://github.com/averne/MasterVolume)**-IPS-Patch, `exosphere.ini` (optional)
 
 ---
