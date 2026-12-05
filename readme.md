@@ -1,6 +1,6 @@
 # Willkommen bei den NiklasCFW Docs
 
-Diese Dokumentation führt dich mit einem **roten Faden** von der **Vorbereitung & Installation** über **Backups** bis zu **Nachbereitung** und **Vertiefung** rund um die Nintendo Switch. Einstieg für alle Schritte: **[Start: Roter Faden](/switch/vorbereitung/roter_faden)**. **OmniNX ist der primäre Installationspfad**, der NiklasCFW Pack wird als Legacy-Fallback geführt. Alle Seiten findest du in der **Seitenleiste** unter „Nintendo Switch“.
+Diese Dokumentation führt dich mit einem **roten Faden** von der **Vorbereitung & Installation** über **Backups** bis zu **Nachbereitung** und **Vertiefung** rund um die Nintendo Switch. Einstieg für alle Schritte: **[Start: Roter Faden](/switch/vorbereitung/roter_faden)**. **OmniNX** ist die Fortführung des NiklasCFW Packs und der Installationspfad dieser Dokumentation. Alle Seiten findest du in der **Seitenleiste** unter „Nintendo Switch“.
 
 [!ref](/switch/vorbereitung/roter_faden)
 
@@ -12,16 +12,16 @@ Diese Dokumentation führt dich mit einem **roten Faden** von der **Vorbereitung
 
 <div style="border: 2px solid #28a745; border-radius: 8px; padding: 1rem; text-align: center;">
 <h3>🎮 Switch V1 (2017-2018)</h3>
-<p><strong>✅ Vollständig modbar</strong></p>
-<p>RCM + Softmod möglich</p>
+<p><strong>✅ Ohne Modchip modbar</strong></p>
+<p>Per RCM, wenn die Konsole ungepatcht ist (Seriennummer prüfen)</p>
 <a href="/switch/vorbereitung/voraussetzungen/serial_check/rcm-methode/" style="background: #28a745; color: white; padding: 0.5rem 1rem; border-radius: 4px; text-decoration: none;">→ Guide starten</a>
 </div>
 
-<div style="border: 2px solid #dc3545; border-radius: 8px; padding: 1rem; text-align: center;">
+<div style="border: 2px solid #fd7e14; border-radius: 8px; padding: 1rem; text-align: center;">
 <h3>🎮 Switch V2/OLED/Lite</h3>
-<p><strong>❌ Nicht modbar</strong></p>
-<p>Hardmod erforderlich</p>
-<a href="/switch/vorbereitung/voraussetzungen/serial_check/modchip/" style="background: #dc3545; color: white; padding: 0.5rem 1rem; border-radius: 4px; text-decoration: none;">→ Prüfen</a>
+<p><strong>🔧 Nur mit Modchip modbar</strong></p>
+<p>Hardmod (Modchip) erforderlich, auch für gepatchte V1</p>
+<a href="/switch/vorbereitung/voraussetzungen/serial_check/modchip/" style="background: #fd7e14; color: white; padding: 0.5rem 1rem; border-radius: 4px; text-decoration: none;">→ Prüfen</a>
 </div>
 
 </div>

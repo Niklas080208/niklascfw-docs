@@ -1,7 +1,7 @@
 # Theme installieren
 
 !!!warning FW 20.x – Theme-Kompatibilität
-Nicht alle Themes sind mit **Firmware 20.x** kompatibel (steht meist beim Theme). Bei Fehler **0100000000000001000** nach Reboot: [Custom Theme entfernen](https://docs.niklascfw.de/switch/fehlerbehebung/theme-visual/0100000000000001000_beheben_(custom_theme)/).
+Nicht alle Themes sind mit **Firmware 20.x** kompatibel (steht meist beim Theme). Bei Fehler **0100000000001000** nach Reboot: [Custom Theme entfernen](https://docs.niklascfw.de/switch/fehlerbehebung/theme-visual/custom_theme/).
 !!!
 
 ---
