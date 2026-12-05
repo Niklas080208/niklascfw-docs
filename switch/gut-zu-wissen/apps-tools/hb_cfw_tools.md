@@ -112,7 +112,7 @@ Bluetooth-Controller von Drittanbietern (sysmodule).
 Speicherdaten-Manager (Alternative zu JKSV).
 
 **OmniNX**  
-CFW-Pack dieser Dokumentation (Nachfolger NiklasCFW Pack).
+CFW-Pack dieser Dokumentation (Fortführung des NiklasCFW Packs).
 
 **NX Activity Log**  
 Spielzeit und Aktivitäts-Infos pro Titel.
