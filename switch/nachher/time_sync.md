@@ -70,5 +70,5 @@ Die Uhrzeit wird automatisch angepasst. Mit **B** das Menü wieder verlassen.
 ---
 
 !!!success Fertig
-Die Systemzeit ist synchronisiert. Bei Download-Problemen später erneut prüfen oder [Fehlerbehebung](/switch/fehlerbehebung/apps-tools/niklascfwdownloadprobleme) lesen.
+Die Systemzeit ist synchronisiert. Bei Download-Problemen später erneut prüfen oder [Fehlerbehebung](/switch/fehlerbehebung/apps-tools/downloader) lesen.
 !!!

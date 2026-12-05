@@ -27,7 +27,7 @@ Ansonsten funktioniert der Download über UltraHand nicht!
 ## Installation {#installation}
 
 >>> UltraHand öffnen
-**UltraHand** starten (L, R und Plus gleichzeitig) und **NiklasCFW Downloader** öffnen.
+**UltraHand** starten (L, R und Plus gleichzeitig) und **OmniNX Downloader** öffnen.
 
 ![|700x420](/images/switch/allgemein/lakka1.jpg)
 
