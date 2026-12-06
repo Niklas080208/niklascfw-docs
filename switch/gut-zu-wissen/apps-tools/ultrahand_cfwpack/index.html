@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849784013722">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849901890659">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="/assets/favicon.png" />
-    <link href="/resources/css/retype.css?v=4.6.0.849784013722" rel="stylesheet">
+    <link href="/resources/css/retype.css?v=4.6.0.849901890659" rel="stylesheet">
 
-    <script data-cfasync="false" src="/resources/js/config.js?v=4.6.0.849784013722" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="/resources/js/config.js?v=4.6.0.849901890659" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="/resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="/resources/js/lunr.js?v=4.6.0.849784013722" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="/resources/js/lunr.js?v=4.6.0.849901890659" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/css/toc-tree.css" />
     <link rel="stylesheet" href="/static/css/ref-cards.css" />
@@ -201,14 +201,14 @@
 <hr>
 <h2 id="pakete">Pakete</h2>
 <ul>
-<li><strong>OmniNX Downloader</strong> – Firmware, Apps, Android, Linux, Lakka, RetroArch, Overlays, Sys-Module und mehr</li>
+<li><strong><a href="https://git.niklascfw.de/OmniNX/OmniNX-Downloader">OmniNX Downloader</a></strong> – Pack- und Firmware-Updates, Apps, Android, Linux, Lakka, RetroArch, Overlays, Sys-Module und mehr</li>
 <li><strong>RebootNX</strong> – Neustart in Hekate, CFW oder OFW</li>
-<li><strong>Package Manager</strong> – Pakete und Overlays aktivieren/deaktivieren (<code translate="no" v-pre>.offload</code>)</li>
-<li><strong>Mod Alchemist</strong> – Mod-Manager</li>
+<li><strong>Package Manager</strong> – Pakete und Overlays ein- und ausblenden</li>
+<li><strong><a href="https://github.com/ppkantorski/Alchemist">Alchemist</a></strong> – Mod-Manager</li>
 <li><strong>Cool Curves</strong> – Kühlerkurven einstellen</li>
-<li><strong>Memory Kit / Memory Config / Memory Switcher</strong> <em>(offload)</em> – RAM-/Speicher-Einstellungen</li>
-<li><strong>Installer Configurator</strong> <em>(offload)</em> – Installer-Konfiguration</li>
-<li><strong>HOC Toolkit</strong> <em>(offload, nur OC)</em> – Horizon-OC-Tools</li>
+<li><strong><a href="https://github.com/ppkantorski/Memory-Kit">Memory Kit</a> / Memory Config / Memory Switcher</strong> <em>(ausgeblendet)</em> – RAM-/Speicher-Einstellungen</li>
+<li><strong>Installer Configurator</strong> <em>(ausgeblendet)</em> – 8GB-RAM- und Hekate-Pro-Auswahl sowie geschützte Pfade für den OmniNX Installer</li>
+<li><strong>HOC Toolkit</strong> <em>(ausgeblendet, nur OC)</em> – Horizon-OC-Tools</li>
 </ul>
 <hr>
 <h2 id="overlays">Overlays</h2>
@@ -217,11 +217,14 @@
     <figcaption class="caption">UltraHand Overlays</figcaption>
 </figure>
 <ul>
-<li><strong>EdiZon</strong> – Cheat-Management <em>(Standard/OC)</em></li>
-<li><strong>sys-patch</strong> – Patch-Management <em>(offload)</em></li>
-<li><strong>Sysmodules</strong> – Modul-Management</li>
-<li><strong>Horizon-OC-Monitor</strong> – System-Monitor</li>
-<li><strong>Horizon OC Overlay</strong>, <strong>FPSLocker</strong>, <strong>ReverseNX-RT</strong> <em>(OC)</em></li>
+<li><strong><a href="https://github.com/ppkantorski/Status-Monitor-Overlay">Status Monitor</a></strong> – System-Monitor</li>
+<li><strong><a href="https://github.com/ppkantorski/QuickNTP">QuickNTP</a></strong> – Uhrzeit synchronisieren</li>
+<li><strong><a href="https://github.com/ppkantorski/ovl-sysmodules">Sysmodules</a></strong> – Sysmodule ein- und ausschalten</li>
+<li><strong><a href="https://github.com/impeeza/sys-patch">sys-patch</a></strong> <em>(ausgeblendet)</em> – Patch-Management</li>
+<li><strong><a href="https://github.com/sthetix/DNS-MITM_Manager">DNS-MitM Manager</a></strong> <em>(ausgeblendet)</em> – Nintendo-Server-Sperre verwalten</li>
+<li><strong><a href="https://github.com/averne/MasterVolume">MasterVolume</a></strong> <em>(ausgeblendet)</em> – Systemlautstärke</li>
+<li><strong><a href="https://github.com/proferabg/EdiZon-Overlay">EdiZon</a></strong> – Cheat-Management <em>(Standard/OC)</em></li>
+<li><strong><a href="https://github.com/Horizon-OC/Horizon-OC">Horizon OC Overlay</a></strong>, <strong><a href="https://github.com/masagrator/FPSLocker">FPSLocker</a></strong>, <strong><a href="https://github.com/masagrator/ReverseNX-RT">ReverseNX-RT</a></strong> <em>(OC)</em></li>
 </ul>
 <div class="flex mb-6">
     <div class="shrink-0 w-1.5 rounded-tl-lg rounded-bl-lg bg-callout-tip"></div>
@@ -234,8 +237,8 @@
             </svg>
         </div>
         <div class="pr-5 ml-3 w-full">
-            <h5>Offload-Pakete aktivieren</h5>
-<p>Liegen standardmäßig deaktiviert unter <code translate="no" v-pre>.offload/</code> – einschalten über <strong>Package Manager</strong>.</p>
+            <h5>Ausgeblendete Pakete und Overlays einschalten</h5>
+<p>Sie liegen ganz normal auf der SD-Karte, sind aber in UltraHand ausgeblendet (<code translate="no" v-pre>hide=true</code> in <code translate="no" v-pre>/config/ultrahand/packages.ini</code> bzw. <code translate="no" v-pre>overlays.ini</code>). Einblenden über <strong>Package Manager</strong> oder im UltraHand-Menü per <strong>Y</strong>.</p>
         </div>
     </div>
 </div>

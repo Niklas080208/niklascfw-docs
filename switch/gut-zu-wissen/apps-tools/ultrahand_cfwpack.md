@@ -8,14 +8,14 @@
 
 ## Pakete
 
-- **OmniNX Downloader** – Firmware, Apps, Android, Linux, Lakka, RetroArch, Overlays, Sys-Module und mehr
+- **[OmniNX Downloader](https://git.niklascfw.de/OmniNX/OmniNX-Downloader)** – Pack- und Firmware-Updates, Apps, Android, Linux, Lakka, RetroArch, Overlays, Sys-Module und mehr
 - **RebootNX** – Neustart in Hekate, CFW oder OFW
-- **Package Manager** – Pakete und Overlays aktivieren/deaktivieren (`.offload`)
-- **Mod Alchemist** – Mod-Manager
+- **Package Manager** – Pakete und Overlays ein- und ausblenden
+- **[Alchemist](https://github.com/ppkantorski/Alchemist)** – Mod-Manager
 - **Cool Curves** – Kühlerkurven einstellen
-- **Memory Kit / Memory Config / Memory Switcher** *(offload)* – RAM-/Speicher-Einstellungen
-- **Installer Configurator** *(offload)* – Installer-Konfiguration
-- **HOC Toolkit** *(offload, nur OC)* – Horizon-OC-Tools
+- **[Memory Kit](https://github.com/ppkantorski/Memory-Kit) / Memory Config / Memory Switcher** *(ausgeblendet)* – RAM-/Speicher-Einstellungen
+- **Installer Configurator** *(ausgeblendet)* – 8GB-RAM- und Hekate-Pro-Auswahl sowie geschützte Pfade für den OmniNX Installer
+- **HOC Toolkit** *(ausgeblendet, nur OC)* – Horizon-OC-Tools
 
 ---
 
@@ -23,14 +23,17 @@
 
 ![UltraHand Overlays|700x420](/images/switch/allgemein/ultrahand_overlays.jpg)
 
-- **EdiZon** – Cheat-Management *(Standard/OC)*
-- **sys-patch** – Patch-Management *(offload)*
-- **Sysmodules** – Modul-Management
-- **Horizon-OC-Monitor** – System-Monitor
-- **Horizon OC Overlay**, **FPSLocker**, **ReverseNX-RT** *(OC)*
+- **[Status Monitor](https://github.com/ppkantorski/Status-Monitor-Overlay)** – System-Monitor
+- **[QuickNTP](https://github.com/ppkantorski/QuickNTP)** – Uhrzeit synchronisieren
+- **[Sysmodules](https://github.com/ppkantorski/ovl-sysmodules)** – Sysmodule ein- und ausschalten
+- **[sys-patch](https://github.com/impeeza/sys-patch)** *(ausgeblendet)* – Patch-Management
+- **[DNS-MitM Manager](https://github.com/sthetix/DNS-MITM_Manager)** *(ausgeblendet)* – Nintendo-Server-Sperre verwalten
+- **[MasterVolume](https://github.com/averne/MasterVolume)** *(ausgeblendet)* – Systemlautstärke
+- **[EdiZon](https://github.com/proferabg/EdiZon-Overlay)** – Cheat-Management *(Standard/OC)*
+- **[Horizon OC Overlay](https://github.com/Horizon-OC/Horizon-OC)**, **[FPSLocker](https://github.com/masagrator/FPSLocker)**, **[ReverseNX-RT](https://github.com/masagrator/ReverseNX-RT)** *(OC)*
 
-!!!tip Offload-Pakete aktivieren
-Liegen standardmäßig deaktiviert unter `.offload/` – einschalten über **Package Manager**.
+!!!tip Ausgeblendete Pakete und Overlays einschalten
+Sie liegen ganz normal auf der SD-Karte, sind aber in UltraHand ausgeblendet (`hide=true` in `/config/ultrahand/packages.ini` bzw. `overlays.ini`). Einblenden über **Package Manager** oder im UltraHand-Menü per **Y**.
 !!!
 
 [!ref text="OmniNX Varianten & Inhalte"](../../vorbereitung/einfuehrung)
