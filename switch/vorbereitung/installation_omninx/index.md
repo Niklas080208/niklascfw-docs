@@ -91,7 +91,7 @@ Wenn „Erfolgreich“ angezeigt wird, erneut **A** oder **Power** drücken. Der
 >>> Uhrzeit in Hekate setzen (nach Reboot)
 Nach dem Neustart in **Hekate** die **Uhrzeit** setzen.
 
-![Platzhalter: Uhrzeit in Hekate setzen](/images/switch/omninx/installation/hekate-clock.png)
+![Uhrzeit in Hekate setzen](/images/switch/omninx/installation/hekate-clock.png)
 >>>
 
 !!!success Nach der Installation
