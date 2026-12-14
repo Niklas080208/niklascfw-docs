@@ -9,7 +9,7 @@ description: "Overlay-Menü und Package-System – Funktionen, Steuerung und Pak
 
 **UltraHand** ist ein Homebrew-Overlay für die Nintendo Switch (HOS 16.0.0+), entwickelt als moderner Ersatz für das klassische *Tesla Menu*. Es bietet ein Skript-System (ähnlich Shell/BASH), mit dem du Dateien, Downloads und Systembefehle steuerst.
 
-![UltraHand Pakete|700x420](/images/switch/allgemein/ultrahand_pakete.jpg)
+![UltraHand Pakete|700x420](/images/switch/omninx/ultrahand/ultrahand-pakete.jpg)
 
 ---
 

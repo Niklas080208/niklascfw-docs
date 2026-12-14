@@ -9,7 +9,7 @@ description: "Vorinstallierte UltraHand-Packages und Overlays im OmniNX-Pack."
 
 Übersicht der **Packages** und **Overlays**, die in OmniNX über **UltraHand** (L + R + Plus) erreichbar sind.
 
-![UltraHand Pakete|700x420](/images/switch/allgemein/ultrahand_pakete.jpg)
+![UltraHand Pakete|700x420](/images/switch/omninx/ultrahand/ultrahand-pakete.jpg)
 
 ---
 
@@ -28,7 +28,7 @@ description: "Vorinstallierte UltraHand-Packages und Overlays im OmniNX-Pack."
 
 ## Overlays
 
-![UltraHand Overlays|700x420](/images/switch/allgemein/ultrahand_overlays.jpg)
+![UltraHand Overlays|700x420](/images/switch/omninx/ultrahand/ultrahand-overlays.jpg)
 
 - **[Status Monitor](https://github.com/ppkantorski/Status-Monitor-Overlay)** – System-Monitor
 - **[QuickNTP](https://github.com/ppkantorski/QuickNTP)** – Uhrzeit synchronisieren
