@@ -62,27 +62,33 @@ Wie in der Anleitung **SD Partition Backup und Restore** – **aber:** SD **nich
 - Führe die Restores für **Boot0 & Boot1** und **SD emuMMC RAW GPP** durch.
 
 >>> Android und/oder Linux herunterladen
-- Boote in deine CFW und lade die Android- und/oder Linux-Installationsdateien über **UltraHand (L + R + Plus) → OmniNX Downloader → Android und/oder Linux** herunter.
+- Boote in deine CFW und lade die Android- und/oder Linux-Installationsdateien über **UltraHand (L + R + Plus) → OmniNX Downloader → Betriebssysteme → Android und/oder Linux** herunter.
 - **Achtung:** Die Switch darf während des Downloads **nicht** in den Standby gehen.
 
-![OmniNX Downloader|700x420](/images/switch/gut-zu-wissen/erweiterte-systeme/android-linux/niklascfwdl.jpg)
+![OmniNX Downloader – Betriebssysteme|700x420](/images/switch/omninx/downloader/betriebssysteme.jpg)
 
-![Android laden|700x420](/images/switch/gut-zu-wissen/erweiterte-systeme/android-linux/downloaderandroid.jpg)
+![Android öffnen|700x420](/images/switch/omninx/downloader/os-android.jpg)
 
-![Linux laden|700x420](/images/switch/gut-zu-wissen/erweiterte-systeme/android-linux/downloaderlinux.jpg)
+![Android laden|700x420](/images/switch/omninx/downloader/android.jpg)
+
+![Linux öffnen|700x420](/images/switch/omninx/downloader/os-linux.jpg)
+
+![Linux laden|700x420](/images/switch/omninx/downloader/linux.jpg)
 
 >>> Android installieren
-- Boote die Switch neu (**Reboot NX → Hekate**). Die Switch startet direkt in Hekate.
+- Boote die Switch neu (**RebootNX → Hekate → Hekate**). Die Switch startet direkt in Hekate.
 - Geh zu **Tools → Partition SD Card** und wähle **Flash Android**.
 - Bestätige mit **Continue**, wenn „Do you want to reboot into Recovery to finish Android installation?“ erscheint.
 - Im Recovery-Menü machst du einen **Factory Reset** (**Format data/factory reset**).
 - Geh zurück und wähle **Apply Update → Choose from Switch SD**. Scrolle bis **Switchroot** – dort liegen die Installationsdateien.
 - Installiere zuerst die **LineageOS-Datei** und anschließend die **Gapps-Datei**.
 
-![Reboot NX → Hekate|500x320](/images/switch/gut-zu-wissen/erweiterte-systeme/android-linux/rebootnxhekate.jpg)
+![RebootNX → Hekate|700x420](/images/switch/omninx/ultrahand/rebootnx-horizonos.jpg)
+
+![RebootNX → Hekate starten|700x420](/images/switch/omninx/ultrahand/rebootnx-hekate.jpg)
 
 >>> Linux installieren
-- Boote die Switch neu (**Reboot NX → Hekate**). Die Switch startet direkt in Hekate.
+- Boote die Switch neu (**RebootNX → Hekate → Hekate**). Die Switch startet direkt in Hekate.
 - Geh zu **Tools → Partition SD Card** und wähle **Flash Linux**.
 - Der Linux-Flasher öffnet sich und fragt, ob du **Continue** (Weiter) oder **Cancel** (Abbrechen) wählen willst.
 
@@ -110,27 +116,33 @@ Diese Methode ist die einfachste, wenn dein emuMMC bereits im **SD File-Format**
 - Kopiere alle zuvor gesicherten Daten wieder auf die SD-Karte.
 
 >>> Android und/oder Linux herunterladen
-- Boote in deine CFW und lade die Android- und/oder Linux-Installationsdateien über **UltraHand (L + R + Plus) → OmniNX Downloader → Android und/oder Linux** herunter.
+- Boote in deine CFW und lade die Android- und/oder Linux-Installationsdateien über **UltraHand (L + R + Plus) → OmniNX Downloader → Betriebssysteme → Android und/oder Linux** herunter.
 - **Achtung:** Die Switch darf während des Downloads **nicht** in den Standby gehen.
 
-![OmniNX Downloader|700x420](/images/switch/gut-zu-wissen/erweiterte-systeme/android-linux/niklascfwdl.jpg)
+![OmniNX Downloader – Betriebssysteme|700x420](/images/switch/omninx/downloader/betriebssysteme.jpg)
 
-![Android laden|700x420](/images/switch/gut-zu-wissen/erweiterte-systeme/android-linux/downloaderandroid.jpg)
+![Android öffnen|700x420](/images/switch/omninx/downloader/os-android.jpg)
 
-![Linux laden|700x420](/images/switch/gut-zu-wissen/erweiterte-systeme/android-linux/downloaderlinux.jpg)
+![Android laden|700x420](/images/switch/omninx/downloader/android.jpg)
+
+![Linux öffnen|700x420](/images/switch/omninx/downloader/os-linux.jpg)
+
+![Linux laden|700x420](/images/switch/omninx/downloader/linux.jpg)
 
 >>> Android installieren
-- Boote die Switch neu (**Reboot NX → Hekate**). Die Switch startet direkt in Hekate.
+- Boote die Switch neu (**RebootNX → Hekate → Hekate**). Die Switch startet direkt in Hekate.
 - Geh zu **Tools → Partition SD Card** und wähle **Flash Android**.
 - Bestätige mit **Continue**, wenn „Do you want to reboot into Recovery to finish Android installation?“ erscheint.
 - Im Recovery-Menü machst du einen **Factory Reset** (**Format data/factory reset**).
 - Geh zurück und wähle **Apply Update → Choose from Switch SD**. Scrolle bis **Switchroot** – dort liegen die Installationsdateien.
 - Installiere zuerst die **LineageOS-Datei** und anschließend die **Gapps-Datei**.
 
-![Reboot NX → Hekate|500x320](/images/switch/gut-zu-wissen/erweiterte-systeme/android-linux/rebootnxhekate.jpg)
+![RebootNX → Hekate|700x420](/images/switch/omninx/ultrahand/rebootnx-horizonos.jpg)
+
+![RebootNX → Hekate starten|700x420](/images/switch/omninx/ultrahand/rebootnx-hekate.jpg)
 
 >>> Linux installieren
-- Boote die Switch neu (**Reboot NX → Hekate**). Die Switch startet direkt in Hekate.
+- Boote die Switch neu (**RebootNX → Hekate → Hekate**). Die Switch startet direkt in Hekate.
 - Geh zu **Tools → Partition SD Card** und wähle **Flash Linux**.
 - Der Linux-Flasher öffnet sich und fragt, ob du **Continue** (Weiter) oder **Cancel** (Abbrechen) wählen willst.
 

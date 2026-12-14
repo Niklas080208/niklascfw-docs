@@ -22,17 +22,17 @@ Ansonsten funktioniert der Download über UltraHand nicht!
 >>> UltraHand öffnen
 **UltraHand** starten (L, R und Plus gleichzeitig) und **OmniNX Downloader** öffnen.
 
-![|700x420](/images/switch/allgemein/lakka1.jpg)
+![UltraHand / Downloader|700x420](/images/switch/omninx/ultrahand/ultrahand-downloader.jpg)
 
->>> RetroArch auswählen
-Runterscrollen und **RetroArch** auswählen.
+>>> Emulatoren öffnen
+Im OmniNX Downloader **Emulatoren** wählen.
 
-![|700x420](/images/switch/allgemein/retroarch1.jpg)
+![Emulatoren im Downloader|700x420](/images/switch/omninx/downloader/emulatoren.jpg)
 
 >>> Download starten
 Auf **RetroArch** tippen und den Download starten (⬇️ Download läuft, ⬆️ Entpacken läuft).
 
-![|700x420](/images/switch/allgemein/retroarch2.jpg)
+![RetroArch im Downloader|700x420](/images/switch/omninx/downloader/emulatoren-retroarch.jpg)
 
 RetroArch ist danach installiert. Als Nächstes den **Forwarder** einrichten (siehe unten).
 

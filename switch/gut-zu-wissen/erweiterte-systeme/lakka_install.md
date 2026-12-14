@@ -16,15 +16,36 @@ Ohne korrekte Zeit funktioniert der Download über UltraHand nicht.
 >>> UltraHand und Downloader öffnen
 **UltraHand** starten (**L + R + Plus**) und **OmniNX Downloader** öffnen.
 
-![UltraHand / Downloader|700x420](/images/switch/allgemein/lakka1.jpg)
+![UltraHand / Downloader|700x420](/images/switch/omninx/ultrahand/ultrahand-downloader.jpg)
+
+>>> Emulatoren öffnen
+Im OmniNX Downloader **Emulatoren** wählen.
+
+![Emulatoren im Downloader|700x420](/images/switch/omninx/downloader/emulatoren.jpg)
 
 >>> Lakka herunterladen
-Runterscrollen, **Lakka** wählen, Download starten (⬇️ Download, ⬆️ Entpacken).
+**Lakka** wählen und den Download starten (⬇️ Download, ⬆️ Entpacken).
 
-![Lakka im Downloader|700x420](/images/switch/allgemein/lakka2.jpg)
+![Lakka im Downloader|700x420](/images/switch/omninx/downloader/emulatoren-lakka.jpg)
+
+!!!tip Lakka fehlt in More Configs?
+Die passende Hekate-INI kannst du einzeln nachladen: **OmniNX Downloader → Betriebssysteme → Hekate INIs → SD Installation → Lakka.ini**.
+
+![Hekate INIs|700x420](/images/switch/omninx/downloader/os-hekate-inis.jpg)
+
+![SD Installation|700x420](/images/switch/omninx/downloader/hekate-inis.jpg)
+
+![Lakka.ini|700x420](/images/switch/omninx/downloader/hekate-inis-sd.jpg)
+!!!
 
 >>> Über RebootNX in Hekate
-**RebootNX** → **Hekate** booten → **More Configs** → **Lakka** starten.
+**RebootNX** → **Hekate** → **Hekate** booten → **More Configs** → **Lakka** starten.
+
+![RebootNX in UltraHand|700x420](/images/switch/omninx/ultrahand/ultrahand-rebootnx.jpg)
+
+![RebootNX – Hekate|700x420](/images/switch/omninx/ultrahand/rebootnx-horizonos.jpg)
+
+![RebootNX – Hekate starten|700x420](/images/switch/omninx/ultrahand/rebootnx-hekate.jpg)
 
 ![Lakka in More Configs|700x420](/images/switch/allgemein/lakka6.jpg)
 
