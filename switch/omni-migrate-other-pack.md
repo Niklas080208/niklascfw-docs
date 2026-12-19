@@ -1,6 +1,6 @@
 # Von einem anderen Pack zu OmniNX
 
-Diese Anleitung ist für dich, wenn du **nicht** vom **NiklasCFW Pack** kommst, sondern von einem **beliebigen anderen CFW-Pack** auf **OmniNX** wechseln willst.
+Diese Anleitung ist für dich, wenn du **nicht** vom **NiklasCFW Pack** kommst, sondern von einem **beliebigen anderen CFW-Pack** auf **OmniNX** wechseln willst. Beim Wechsel bleibt dein emuMMC, die Spielstände und deine Spiele erhalten.
 
 ---
 
