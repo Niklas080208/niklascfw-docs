@@ -24,7 +24,7 @@ Unter **Temporary Overrides** die maximalen Werte für CPU/GPU/RAM prüfen und m
 ![HOC Temporary Overrides](/images/switch/omninx/overclocking/hoc-temp-overrides.gif)
 
 !!!warning Neustart nach HOC-Änderungen
-Wurden Einstellungen in **Horizon OC Gaea** geändert, ist ein **Neustart der Konsole** zwingend nötig. Ohne Neustart werden die Werte nicht übernommen.
+Wurden Einstellungen in **Horizon OC** geändert, ist ein **Neustart der Konsole** zwingend nötig. Ohne Neustart werden die Werte nicht übernommen.
 !!!
 
 ### Referenzwerte (Dock)

@@ -20,8 +20,8 @@ Falsches bzw. zu starkes Übertakten kann zu **irreparablen Schäden** an der Ha
 - **OmniNX OC Pack** installiert
 - Folgende Tools mittels **Package Manager** in Ultrahand aktiviert:
   - **Overlays**
-    - Horizon OC Monitor
-    - Horizon OC Gaea
+    - Status Monitor
+    - Horizon OC
     - FPSLocker (optional)
     - ReverseNX-RT (optional)
   - **Sysmodules**
@@ -38,8 +38,8 @@ Stelle Ultrahand auf **Englisch** um: Die Menüs sind übersichtlicher und die F
 
 | Tool | Beschreibung |
 |------|--------------|
-| **Horizon OC Gaea** | Übertaktungsprogramm; erweitertes CPU-, GPU- und RAM-Tuning mit benutzerfreundlichen Konfigurationstools. |
-| **Horizon OC Monitor** | Detailliertes Überwachungstool: aktuelle Taktraten, Stromverbrauch, Auflösung, FPS. |
+| **Horizon OC** | Übertaktungsprogramm; erweitertes CPU-, GPU- und RAM-Tuning mit benutzerfreundlichen Konfigurationstools. |
+| **Status Monitor** | Detailliertes Überwachungstool: aktuelle Taktraten, Stromverbrauch, Auflösung, FPS. |
 | **FPSLocker** | Reguliert die Bildwiederholfrequenz (FPS) von Spielen. |
 | **ReverseNX-RT** | Alternative zu ReverseNX; schaltet in Echtzeit zwischen Handheld- und Docking-Modus. |
 | **SaltyNX** | Sysmodule zum Einfügen von benutzerdefiniertem Code. |
