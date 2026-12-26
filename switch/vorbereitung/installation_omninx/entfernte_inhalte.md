@@ -111,7 +111,7 @@ Insgesamt **63** Einträge in der Clean-Liste, **224** in der Update-Liste, **51
 | `sd:/bootloader/ini2` | :icon-trash: | :icon-trash: |
 | `sd:/bootloader/nyx.ini` | — | :icon-trash: |
 | `sd:/bootloader/patches.ini` | :icon-trash: | :icon-trash: |
-| `sd:/bootloader/payloads` | :icon-trash: | :icon-trash: |
+| `sd:/bootloader/payloads` | :icon-trash: | nur Payloads aus dem Pack, eigene bleiben (ab 2.3.1) |
 | `sd:/bootloader/reboot` | :icon-trash: | :icon-trash: |
 | `sd:/bootloader/res` | :icon-trash: | :icon-trash: |
 | `sd:/bootloader/sys` | :icon-trash: | :icon-trash: |

@@ -62,10 +62,10 @@ Wie in der Anleitung **SD Partition Backup und Restore** – **aber:** SD **nich
 - Führe die Restores für **Boot0 & Boot1** und **SD emuMMC RAW GPP** durch.
 
 >>> Android und/oder Linux herunterladen
-- Boote in deine CFW und lade die Android- und/oder Linux-Installationsdateien über **UltraHand (L + R + Plus) → OmniNX Downloader → Betriebssysteme → Android und/oder Linux** herunter.
+- Boote in deine CFW und lade die Android- und/oder Linux-Installationsdateien über **UltraHand (L + R + Plus) → OmniNX Downloader → Systeme & Payloads → Android und/oder Linux** herunter.
 - **Achtung:** Die Switch darf während des Downloads **nicht** in den Standby gehen.
 
-![OmniNX Downloader – Betriebssysteme|700x420](/images/switch/omninx/downloader/betriebssysteme.jpg)
+![OmniNX Downloader – Systeme & Payloads|700x420](/images/switch/omninx/downloader/betriebssysteme.jpg)
 
 ![Android öffnen|700x420](/images/switch/omninx/downloader/os-android.jpg)
 
@@ -116,10 +116,10 @@ Diese Methode ist die einfachste, wenn dein emuMMC bereits im **SD File-Format**
 - Kopiere alle zuvor gesicherten Daten wieder auf die SD-Karte.
 
 >>> Android und/oder Linux herunterladen
-- Boote in deine CFW und lade die Android- und/oder Linux-Installationsdateien über **UltraHand (L + R + Plus) → OmniNX Downloader → Betriebssysteme → Android und/oder Linux** herunter.
+- Boote in deine CFW und lade die Android- und/oder Linux-Installationsdateien über **UltraHand (L + R + Plus) → OmniNX Downloader → Systeme & Payloads → Android und/oder Linux** herunter.
 - **Achtung:** Die Switch darf während des Downloads **nicht** in den Standby gehen.
 
-![OmniNX Downloader – Betriebssysteme|700x420](/images/switch/omninx/downloader/betriebssysteme.jpg)
+![OmniNX Downloader – Systeme & Payloads|700x420](/images/switch/omninx/downloader/betriebssysteme.jpg)
 
 ![Android öffnen|700x420](/images/switch/omninx/downloader/os-android.jpg)
 

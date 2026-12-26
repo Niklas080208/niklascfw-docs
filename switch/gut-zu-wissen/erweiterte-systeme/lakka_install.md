@@ -29,7 +29,7 @@ Im OmniNX Downloader **Emulatoren** wählen.
 ![Lakka im Downloader|700x420](/images/switch/omninx/downloader/emulatoren-lakka.jpg)
 
 !!!tip Lakka fehlt in More Configs?
-Die passende Hekate-INI kannst du einzeln nachladen: **OmniNX Downloader → Betriebssysteme → Hekate INIs → SD Installation → Lakka.ini**.
+Die passende Hekate-INI kannst du einzeln nachladen: **OmniNX Downloader → Systeme & Payloads → Hekate INIs → SD Installation → Lakka.ini**.
 
 ![Hekate INIs|700x420](/images/switch/omninx/downloader/os-hekate-inis.jpg)
 

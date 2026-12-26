@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850999502360">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851559227112">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Monitoring</title>
     <meta name="title" content="Monitoring">
-    <meta name="description" content="Horizon OC Monitor (erweiterte Version von Status Monitor) zeigt Frequenzen, Stromverbrauch, Auflösung, FPS und Temperaturen.">
+    <meta name="description" content="Status Monitor zeigt Frequenzen, Stromverbrauch, Auflösung, FPS und Temperaturen.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.niklascfw.de/switch/overclocking/monitoring/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://docs.niklascfw.de/switch/overclocking/monitoring/">
     <meta property="og:title" content="Monitoring">
-    <meta property="og:description" content="Horizon OC Monitor (erweiterte Version von Status Monitor) zeigt Frequenzen, Stromverbrauch, Auflösung, FPS und Temperaturen.">
+    <meta property="og:description" content="Status Monitor zeigt Frequenzen, Stromverbrauch, Auflösung, FPS und Temperaturen.">
     <meta property="og:image" content="https://docs.niklascfw.de/images/switch/omninx/overclocking/hoc-status-monitor.gif">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -34,7 +34,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://docs.niklascfw.de/switch/overclocking/monitoring/">
     <meta name="twitter:title" content="Monitoring">
-    <meta name="twitter:description" content="Horizon OC Monitor (erweiterte Version von Status Monitor) zeigt Frequenzen, Stromverbrauch, Auflösung, FPS und Temperaturen.">
+    <meta name="twitter:description" content="Status Monitor zeigt Frequenzen, Stromverbrauch, Auflösung, FPS und Temperaturen.">
     <meta name="twitter:image" content="https://docs.niklascfw.de/images/switch/omninx/overclocking/hoc-status-monitor.gif">
     <meta name="twitter:image:alt" content="Monitoring">
 
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="/assets/favicon.png" />
-    <link href="/resources/css/retype.css?v=4.6.0.850999502360" rel="stylesheet">
+    <link href="/resources/css/retype.css?v=4.6.0.851559227112" rel="stylesheet">
 
-    <script data-cfasync="false" src="/resources/js/config.js?v=4.6.0.850999502360" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="/resources/js/config.js?v=4.6.0.851559227112" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="/resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="/resources/js/lunr.js?v=4.6.0.850999502360" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="/resources/js/lunr.js?v=4.6.0.851559227112" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/css/toc-tree.css" />
     <link rel="stylesheet" href="/static/css/ref-cards.css" />
@@ -192,7 +192,7 @@
 
                 <!-- Page content  -->
 <h1 id="monitoring">Monitoring</h1>
-<p><strong>Horizon OC Monitor</strong> (erweiterte Version von Status Monitor) zeigt Frequenzen, Stromverbrauch, Auflösung, FPS und Temperaturen.</p>
+<p><strong><a href="https://github.com/ppkantorski/Status-Monitor-Overlay">Status Monitor</a></strong> zeigt Frequenzen, Stromverbrauch, Auflösung, FPS und Temperaturen.</p>
 <p>Bei den Layouts <strong>Mini</strong> und <strong>Micro</strong> sind nicht alle Elemente voraktiviert. Einstellungen erreichst du mit <strong>Y</strong>:</p>
 <ul>
 <li><strong>Elements</strong>: Was angezeigt wird</li>
@@ -211,8 +211,8 @@
             </svg>
         </div>
         <div class="pr-5 ml-3 w-full">
-            <h5>Echte Temperaturen</h5>
-<p>Aktiviere den Toggle <strong>Real Temperatures</strong>, damit CPU, GPU und RAM echte Werte zeigen. <strong>TMP</strong> ist nur ein berechneter Wert und meist niedriger, daher eher deaktivieren.</p>
+            <h5>Temperaturen von CPU, GPU und RAM</h5>
+<p>Aktiviere <strong>CPU/GPU/RAM Temps</strong>, um die Temperaturen von CPU, GPU und RAM einzeln anzuzeigen. <strong>SOC/PCB/Skin Temps</strong> zeigt dagegen nur SoC, Platine und Gehäuse.</p>
         </div>
     </div>
 </div>
