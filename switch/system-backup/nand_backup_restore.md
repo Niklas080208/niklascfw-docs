@@ -35,7 +35,7 @@ Liegt `backup/` nicht mehr auf der microSD, kopiere den Ordner zurück in den **
 >>> Hekate öffnen und Tools starten
 Starte **Hekate** und tippe auf **Tools**.
 
-![Hekate Tools|700x420](/images/switch/system-backup/nand-backup/hekate_tools.jpg)
+![Hekate Tools|700x420](/images/switch/allgemein/hekate_tools.png)
 
 >>> Restore eMMC öffnen
 Wähle **Restore eMMC**.

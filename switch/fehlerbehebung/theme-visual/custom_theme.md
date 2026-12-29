@@ -15,9 +15,11 @@ Die Lösung: das installierte Theme entfernen. Am schnellsten geht das mit **Rep
 
 +++ Methode 1: RepairNX
 >>> RepairNX starten
-Starte die Switch in **hekate** und tippe unter **Launch** auf **RepairNX**.
+Starte die Switch in **hekate**, tippe unter **Launch** auf **Extras** und dann auf **RepairNX**.
 
-![hekate Launch mit RepairNX|700x394](/images/switch/fehlerbehebung/repairnx/hekate_launch.png)
+![hekate Launch mit Extras|700x394](/images/switch/allgemein/hekate_launch_extras.png)
+
+![Extras mit RepairNX|700x394](/images/switch/allgemein/hekate_extras_repairnx.png)
 
 >>> Theme entfernen
 Wähle **Fix 0100000000001000 (Installiertes Theme)**. RepairNX löscht die Theme-Ordner für Home-Menü, Benutzerauswahl und Benutzerseite.

@@ -15,7 +15,11 @@ Solltest du z. B. den GPU-Takt trotz **Uncapped Clocks** nicht über 998/1075 MH
 3. **High UV Table**: Diese Spannungstabelle muss aktiv sein damit **Werte über 1152 MHz** einstellbar werden.
 
 !!!danger Boot-Probleme
-Startet die Konsole auf Grund zu aggressiver Übertaktungswerte nicht mehr, kann man ganz einfach über eine zusätzliche Ini-Datei in die CFW booten und diese korrigieren. Zu finden unter: **Hekate - More Config - "CFW-EmuMMC (Kein OC)"**
+Startet die Konsole auf Grund zu aggressiver Übertaktungswerte nicht mehr, kann man ganz einfach über eine zusätzliche Ini-Datei in die CFW booten und diese korrigieren. Zu finden unter: **Hekate → Launch → Weitere Configs → „CFW-EmuMMC (Kein OC)“** (oder **More Configs** auf der Startseite).
+
+![Weitere Configs im Launch-Menü|700x394](/images/switch/allgemein/hekate_launch_weitere_configs.png)
+
+![CFW-EmuMMC (Kein OC)|700x394](/images/switch/allgemein/hekate_weitere_configs.png)
 !!!
 
 !!!info Hard-Reset

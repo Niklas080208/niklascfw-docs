@@ -101,7 +101,7 @@ Wie in der Anleitung **SD Partition Backup und Restore** – **aber:** SD **nich
 
 - Klicke unten links auf **Nyx Settings**.
 
-![Nyx Settings|700x420](/images/switch/allgemein/hekate_nyx_settings.jpg)
+![Nyx Settings|700x420](/images/switch/allgemein/hekate_nyx_settings.png)
 
 - Wähle **Dump Joy-Con BT** aus und bestätige die Meldung mit **Ok**.
 
@@ -156,7 +156,7 @@ Diese Methode ist die einfachste, wenn dein emuMMC bereits im **SD File-Format**
 >>> Joy-Con dumpen
 - Klicke unten links auf **Nyx Settings**.
 
-![Nyx Settings|700x420](/images/switch/allgemein/hekate_nyx_settings.jpg)
+![Nyx Settings|700x420](/images/switch/allgemein/hekate_nyx_settings.png)
 
 - Wähle **Dump Joy-Con BT** aus und bestätige die Meldung mit **Ok**.
 +++

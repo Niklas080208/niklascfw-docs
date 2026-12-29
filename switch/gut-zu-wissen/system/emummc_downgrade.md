@@ -67,9 +67,11 @@ Die **Ziel-Firmware** (muss zu deiner **geplanten Atmosphère-Version** passen) 
 Starte die Konsole in **Hekate**.
 
 >>> Lockpick RCM öffnen
-Im **Launch**-Menü **Lockpick RCM** starten.
+Im **Launch**-Menü auf **Extras** tippen und **Lockpick RCM** starten.
 
-![Hekate – Launch-Menü mit Lockpick RCM|700x420](/images/switch/gut-zu-wissen/system/emummc-downgrade/hekate-launch.jpg)
+![hekate Launch mit Extras|700x420](/images/switch/allgemein/hekate_launch_extras.png)
+
+![Extras mit Lockpick RCM|700x420](/images/switch/allgemein/hekate_extras_lockpick.png)
 
 >>> Keys vom SysNAND (höchste FW)
 Im Lockpick-RCM-Menü mit **Joy-Con oder Vol +/-** steuern, mit **A oder Power** bestätigen. Wähle **Dump from SysMMC** (bzw. den Eintrag zum Auslesen vom **SysNAND** mit der **höchsten Firmware**).

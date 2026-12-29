@@ -36,9 +36,11 @@ Diese Anleitung beschreibt **RepairNX 0.4.0** (ab OmniNX 2.2.1). Die Version ste
 Starte die Switch in **hekate**.
 
 >>> RepairNX auswählen
-Tippe unter **Launch** auf **RepairNX**.
+Tippe unter **Launch** auf **Extras** und dann auf **RepairNX**.
 
-![hekate Launch mit RepairNX|700x394](/images/switch/fehlerbehebung/repairnx/hekate_launch.png)
+![hekate Launch mit Extras|700x394](/images/switch/allgemein/hekate_launch_extras.png)
+
+![Extras mit RepairNX|700x394](/images/switch/allgemein/hekate_extras_repairnx.png)
 
 Alternativ findest du den Payload unter **Payloads** → `RepairNX.bin`.
 

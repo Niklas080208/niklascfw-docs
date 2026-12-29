@@ -20,12 +20,12 @@ Willst du **Hekate** statt CFW, drücke beim Erscheinen des Hekate-Bootscreens *
 >>> Hekate öffnen
 Starte **Hekate** und tippe oben rechts auf **Close**.
 
-![Hekate Launch – Close|700x420](/images/switch/allgemein/hekate_launch_close.jpg)
+![Hekate Launch – Close|700x420](/images/switch/allgemein/hekate_launch_close.png)
 
 >>> Options öffnen
 Wähle **Options**.
 
-![Hekate Options|700x420](/images/switch/allgemein/hekate_options.jpg)
+![Hekate Options|700x420](/images/switch/allgemein/hekate_options.png)
 
 >>> Auto Boot konfigurieren
 Tippe auf **Auto Boot** und wähle **CFW - emuMMC**.

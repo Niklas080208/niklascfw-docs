@@ -27,7 +27,8 @@ author:
 - **Drei Varianten** – Light (minimal), Standard (voll) und OC (alles aus Light/Standard plus Overclocking-Tools)
 - **Vollständiges CFW-Setup** – Sofort einsatzbereit mit Atmosphere, Hekate und wichtigen Tools
 - **Ultrahand** – Overlay-Menü und Package-System (OmniNX Downloader, Alchemist, Package Manager und weitere)
-- **Vorinstallierte Payloads** – u. a. RepairNX (Recovery, vormals APL), Lockpick RCM Pro, TegraExplorer, [modchip_toolbox](https://github.com/DefenderOfHyrule/modchip-toolbox), [HWTest-RCM](https://github.com/Creased/HWTest-RCM), OmniNX Installer
+- **Vorinstallierte Payloads** – u. a. RepairNX (Recovery, vormals APL), [DumpNX](/switch/gut-zu-wissen/apps-tools/dumpnx/index.md) (Spiele und Spielstände sichern), Lockpick RCM Pro, TegraExplorer, [modchip_toolbox](https://github.com/DefenderOfHyrule/modchip-toolbox), [HWTest-RCM](https://github.com/Creased/HWTest-RCM), OmniNX Installer. Die wichtigsten liegen in hekate unter **Launch → Extras**
+- **Schnelle hekate-Oberfläche** – Nyx läuft auf dem Hauptprozessor, USB-Speicher mit **USB 3**
 - **Sicherheit und Patches** – sys-patch, DNS-MitM (Nintendo-Server standardmäßig blockiert)
 
 ### Varianten im Überblick
@@ -121,7 +122,7 @@ In jeder Variante enthalten, aber nicht in der Tabelle oben aufgeführt:
 
 - **[Atmosphere](https://github.com/Atmosphere-NX/Atmosphere)**, **[Hekate](https://github.com/CTCaer/hekate)** / Nyx, **[sys-patch](https://github.com/impeeza/sys-patch)**, **[Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay)** + **[nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader)**
 - Pro-Variante (emuMMC auf eMMC): **[hekate-pro](https://git.niklascfw.de/OmniNX/hekate-pro)**, **[Atmosphère-Pro](https://git.niklascfw.de/OmniNX/Atmosphere-Pro)** (OmniNX-Builds der NaGaa95-Forks)
-- Payloads: **[RepairNX](https://git.niklascfw.de/OmniNX/RepairNX)**, **[Lockpick RCM Pro](https://github.com/sthetix/Lockpick_RCM_Pro)**, **[TegraExplorer](https://git.niklascfw.de/OmniNX/TegraExplorer)**, **[modchip_toolbox](https://github.com/DefenderOfHyrule/modchip-toolbox)**, **[HWTest-RCM](https://github.com/Creased/HWTest-RCM)**, **[OmniNX Installer](https://git.niklascfw.de/OmniNX/OmniNX-Installer-Payload)**
+- Payloads: **[RepairNX](https://git.niklascfw.de/OmniNX/RepairNX)**, **[DumpNX](https://git.niklascfw.de/OmniNX/DumpNX)**, **[Lockpick RCM Pro](https://github.com/sthetix/Lockpick_RCM_Pro)**, **[TegraExplorer](https://git.niklascfw.de/OmniNX/TegraExplorer)**, **[modchip_toolbox](https://github.com/DefenderOfHyrule/modchip-toolbox)**, **[HWTest-RCM](https://github.com/Creased/HWTest-RCM)**, **[OmniNX Installer](https://git.niklascfw.de/OmniNX/OmniNX-Installer-Payload)**
 - Modchip-Firmware: **[μsk](https://git.niklascfw.de/OmniNX/PicoFly-usk)** (`update.bin`; OmniNX-Version mit Samsung-T7-Kompatibilität, Danke an Woody; wird z. B. über **modchip_toolbox** geflasht)
 - DNS-MitM (Hosts), USB 3.0 Force, OmniNX Sphaira-Theme, Boot-Logos, HorizonOS-Logo-Patch, **[Theme-Patches](https://github.com/exelix11/theme-patches)** (Standard/OC), **[MasterVolume](https://github.com/averne/MasterVolume)**-IPS-Patch, `exosphere.ini` (optional)
 
@@ -158,7 +159,7 @@ OmniNX baut auf der Arbeit vieler Entwickler auf. Danke an:
 - **Horizon-OC** – [Horizon OC](https://github.com/Horizon-OC/Horizon-OC) (Overclocking, KIP, OC-Overlay, Benchmark-Toolbox)
 - **luketanti** – [CyberFoil](https://github.com/luketanti/CyberFoil)
 - **averne** – [MasterVolume](https://github.com/averne/MasterVolume)
-- **NiklasCFW** & **Woody-NX** – OmniNX-Pack; [OmniNX Installer](https://git.niklascfw.de/OmniNX/OmniNX-Installer-Payload), [OmniNX Downloader](https://git.niklascfw.de/OmniNX/OmniNX-Downloader), [RepairNX](https://git.niklascfw.de/OmniNX/RepairNX), [swr-ini-tool](https://git.niklascfw.de/OmniNX/swr-ini-tool), RebootNX, Package Manager, Installer Configurator, Memory Switcher; Vorgänger NiklasCFW Pack
+- **NiklasCFW** & **Woody-NX** – OmniNX-Pack; [OmniNX Installer](https://git.niklascfw.de/OmniNX/OmniNX-Installer-Payload), [OmniNX Downloader](https://git.niklascfw.de/OmniNX/OmniNX-Downloader), [RepairNX](https://git.niklascfw.de/OmniNX/RepairNX), [DumpNX](https://git.niklascfw.de/OmniNX/DumpNX), [swr-ini-tool](https://git.niklascfw.de/OmniNX/swr-ini-tool), RebootNX, Package Manager, Installer Configurator, Memory Switcher; Vorgänger NiklasCFW Pack
 ===
 
 ---

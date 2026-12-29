@@ -15,9 +15,11 @@ Die Lösung: das Sysmodul aus `atmosphere/contents/4200000000000010` entfernen, 
 
 +++ Methode 1: RepairNX
 >>> RepairNX starten
-Starte die Switch in **hekate** und tippe unter **Launch** auf **RepairNX**.
+Starte die Switch in **hekate**, tippe unter **Launch** auf **Extras** und dann auf **RepairNX**.
 
-![hekate Launch mit RepairNX|700x394](/images/switch/fehlerbehebung/repairnx/hekate_launch.png)
+![hekate Launch mit Extras|700x394](/images/switch/allgemein/hekate_launch_extras.png)
+
+![Extras mit RepairNX|700x394](/images/switch/allgemein/hekate_extras_repairnx.png)
 
 >>> Sysmodul deinstallieren öffnen
 Wähle **Sysmodul deinstallieren (Fehlercode = Title ID)**.
