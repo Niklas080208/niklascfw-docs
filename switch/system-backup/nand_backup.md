@@ -14,7 +14,7 @@ Ein **SysNAND-Backup** sichert den internen Speicher deiner Switch (eMMC). Lege 
 >>> Hekate öffnen und Tools starten
 Starte **Hekate** und tippe auf **Tools**.
 
-![Hekate Tools|700x420](/images/switch/system-backup/nand-backup/hekate_tools.jpg)
+![Hekate Tools|700x420](/images/switch/allgemein/hekate_tools.png)
 
 >>> Backup eMMC öffnen
 Wähle **Backup eMMC**.

@@ -22,15 +22,15 @@ In der **OFW** alle gewünschten **Spiele**, **Updates** und **DLCs** aus dem eS
 Die Switch **neu starten**, bis du im **Hekate-Bootloader** landest.
 
 >>> prod.keys mit Lockpick RCM dumpen
-In Hekate: **Lockpick_RCM** → nur **Dump from SysMMC** → mit **A** oder **Power** starten und durchlaufen lassen. Anschließend **Reboot to hekate** auswählen und wieder mit **A** oder **Power** bestätigen.
+In Hekate: **Launch** → **Extras** → **Lockpick RCM** → nur **Dump from SysMMC** → mit **A** oder **Power** starten und durchlaufen lassen. Anschließend **Reboot to hekate** auswählen und wieder mit **A** oder **Power** bestätigen.
 
 >>> Stock CFW starten
-In Hekate: **More Config** → **Stock CFW** starten.
+In Hekate: **Launch** → **Weitere Configs** (oder **More Configs** auf der Startseite) → **Stock CFW** starten.
 
 >>>
 
-!!!tip Stock CFW fehlt unter More Config?
-Über **UltraHand** → **OmniNX Downloader** → **Ini** nachladen. Danach erscheint **Stock CFW** unter **More Config** in Hekate.
+!!!tip Stock CFW fehlt unter Weitere Configs?
+Über **UltraHand** → **OmniNX Downloader** → **Ini** nachladen. Danach erscheint **Stock CFW** unter **Weitere Configs** in Hekate.
 !!!
 
 !!!tip Fehler SphairaError_KeyMissingNcaKeyArea

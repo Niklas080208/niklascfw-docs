@@ -1,6 +1,6 @@
 # prod.keys dumpen mit Lockpick RCM Pro
 
-Falls du noch keine **prod.keys** hast, dumpe sie in Hekate mit **Lockpick RCM Pro**. Ab **OmniNX 2.1.1** startet der Launch-Eintrag **Lockpick_RCM** diese Version ([Lockpick RCM Pro](https://github.com/sthetix/Lockpick_RCM_Pro)).
+Falls du noch keine **prod.keys** hast, dumpe sie in Hekate mit **Lockpick RCM Pro**. Ab **OmniNX 2.1.1** startet der Eintrag **Lockpick RCM** diese Version ([Lockpick RCM Pro](https://github.com/sthetix/Lockpick_RCM_Pro)).
 
 !!!info Navigation
 Unten in der Leiste steht die Bedienung:
@@ -19,9 +19,11 @@ Nach dem Dump wechselt die Leiste auf **Hold VOL+: Screenshot** und **Any Button
 ## Keys dumpen
 
 >>> Lockpick RCM starten
-In **Hekate** unter **Launch** den Eintrag **Lockpick_RCM** auswählen.
+In **Hekate** unter **Launch** auf **Extras** tippen und dort **Lockpick RCM** auswählen.
 
-![Lockpick RCM Pro in Hekate|700x420](/images/switch/system-backup/prodkeys/hekate-lockpick.png)
+![hekate Launch mit Extras|700x420](/images/switch/allgemein/hekate_launch_extras.png)
+
+![Extras mit Lockpick RCM|700x420](/images/switch/allgemein/hekate_extras_lockpick.png)
 
 >>> Dump from SysMMC
 **Dump from SysMMC** ist markiert. Mit **A** oder **Power** starten und warten, bis der Lauf durch ist. Die Konsole dabei nicht ausschalten.
@@ -57,3 +59,5 @@ PRODINFO enthält Kalibrierungsdaten und Zertifikate dieser Konsole. Die Daten l
 
 Im Ordner liegen `partitions/PRODINFO` (Hekate-Format) sowie `dumps/prodinfo.enc` und `dumps/prodinfo.dec`. Ein Backup nur auf der microSD schützt nicht vor Kartenausfall oder versehentlichem Löschen.
 !!!
+
+[!ref text="Spiele und Spielstände sichern mit DumpNX"](/switch/gut-zu-wissen/apps-tools/dumpnx/index.md)

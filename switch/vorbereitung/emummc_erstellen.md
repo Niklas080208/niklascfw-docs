@@ -42,7 +42,7 @@ Bei der **SD-Partition**-Methode wird die SD-Karte **formatiert**. Sichere vorhe
 1. **Hekate** starten.
 2. Falls du im **Launch-Menü** landest, oben rechts auf **Close** tippen.
 
-![Hekate Close](/images/switch/omninx/emummc/hekate-launch-close.jpeg)
+![Hekate Close](/images/switch/allgemein/hekate_launch_close.png)
 
 3. In Hekate von **Home** zu **emuMMC** → **Create emuMMC** gehen.
 
@@ -107,7 +107,7 @@ Diese Wahl solltest du **jetzt** treffen. Später die Partitionsaufteilung zu ä
 
 2. Falls du im **Launch-Menü** landest, oben rechts auf **Close** tippen.
 
-![Hekate Close](/images/switch/omninx/emummc/hekate-launch-close.jpeg)
+![Hekate Close](/images/switch/allgemein/hekate_launch_close.png)
 
 3. Gehe zu **emuMMC** → **Create emuMMC**.
 
@@ -135,7 +135,7 @@ Gilt für **SD-Partition** und **SD-File**:
 
 - **Close** tippen, dann unter **Launch** die **CFW über CFW-EmuMMC** starten.
 
-![Hekate Launch](/images/switch/omninx/emummc/hekate-launch-emummc.jpeg)
+![Hekate Launch](/images/switch/allgemein/hekate_launch_cfw.png)
 
 ---
 

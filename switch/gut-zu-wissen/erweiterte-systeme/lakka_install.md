@@ -28,7 +28,7 @@ Im OmniNX Downloader **Emulatoren** wählen.
 
 ![Lakka im Downloader|700x420](/images/switch/omninx/downloader/emulatoren-lakka.jpg)
 
-!!!tip Lakka fehlt in More Configs?
+!!!tip Lakka fehlt in Weitere Configs?
 Die passende Hekate-INI kannst du einzeln nachladen: **OmniNX Downloader → Systeme & Payloads → Hekate INIs → SD Installation → Lakka.ini**.
 
 ![Hekate INIs|700x420](/images/switch/omninx/downloader/os-hekate-inis.jpg)
@@ -39,7 +39,7 @@ Die passende Hekate-INI kannst du einzeln nachladen: **OmniNX Downloader → Sys
 !!!
 
 >>> Über RebootNX in Hekate
-**RebootNX** → **Hekate** → **Hekate** booten → **More Configs** → **Lakka** starten.
+**RebootNX** → **Hekate** → **Hekate** booten → **Launch** → **Weitere Configs** → **Lakka** starten.
 
 ![RebootNX in UltraHand|700x420](/images/switch/omninx/ultrahand/ultrahand-rebootnx.jpg)
 
@@ -61,16 +61,16 @@ Die passende Hekate-INI kannst du einzeln nachladen: **OmniNX Downloader → Sys
 >>> Hekate und Nyx Settings
 In **Hekate** oben rechts **Close** tippen.
 
-![Hekate Close|700x420](/images/switch/allgemein/hekate_launch_close.jpg)
+![Hekate Close|700x420](/images/switch/allgemein/hekate_launch_close.png)
 
 Unten links **Nyx Settings** → **Dump Joy-Con BT** → **OK**.
 
-![Nyx Settings|700x420](/images/switch/allgemein/hekate_nyx_settings.jpg)
+![Nyx Settings|700x420](/images/switch/allgemein/hekate_nyx_settings.png)
 
 >>> Lakka booten
-**More Configs** → **Lakka** wählen.
+Auf der Startseite **More Configs** → **Lakka** wählen. Alternativ geht es über **Launch** → **Weitere Configs**.
 
-![More Configs|700x420](/images/switch/allgemein/hekate_more_configs.jpg)
+![More Configs|700x420](/images/switch/allgemein/hekate_more_configs.png)
 
 ![Lakka auswählen|700x420](/images/switch/allgemein/hekate_more_configs1.jpg)
 

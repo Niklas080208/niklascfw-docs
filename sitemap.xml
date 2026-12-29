@@ -9,20 +9,28 @@
     <lastmod>2026-12-13T22:34:34Z</lastmod>
   </url>
   <url>
+    <loc>https://docs.niklascfw.de/switch/vorbereitung/einfuehrung/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
+  </url>
+  <url>
     <loc>https://docs.niklascfw.de/switch/vorbereitung/pack_einrichten/</loc>
     <lastmod>2026-08-26T18:52:27Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/vorbereitung/einfuehrung/</loc>
-    <lastmod>2026-12-06T20:50:54Z</lastmod>
+    <loc>https://docs.niklascfw.de/switch/vorbereitung/emummc_erstellen/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/nachher/time_sync/</loc>
     <lastmod>2026-12-05T12:00:59Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/vorbereitung/emummc_erstellen/</loc>
-    <lastmod>2026-08-26T18:52:27Z</lastmod>
+    <loc>https://docs.niklascfw.de/switch/system-backup/prodkeys/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/system-backup/sd_partition_backup_restore/</loc>
+    <lastmod>2026-08-19T20:21:32Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/nachher/forwarder_installieren/</loc>
@@ -31,10 +39,6 @@
   <url>
     <loc>https://docs.niklascfw.de/switch/vorbereitung/voraussetzungen/serial_check/</loc>
     <lastmod>2026-06-11T01:01:34Z</lastmod>
-  </url>
-  <url>
-    <loc>https://docs.niklascfw.de/switch/system-backup/sd_partition_backup_restore/</loc>
-    <lastmod>2026-08-19T20:21:32Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/system/nintendo-server/</loc>
@@ -50,19 +54,19 @@
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/system-backup/nand_backup_restore/</loc>
-    <lastmod>2026-07-21T10:39:30Z</lastmod>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/system-backup/nand_backup/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/vorbereitung/voraussetzungen/richtige_sd/</loc>
     <lastmod>2026-07-16T16:45:01Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/system-backup/nand_backup/</loc>
-    <lastmod>2026-07-21T10:45:51Z</lastmod>
-  </url>
-  <url>
-    <loc>https://docs.niklascfw.de/switch/system-backup/prodkeys/</loc>
-    <lastmod>2026-10-26T22:18:53Z</lastmod>
+    <loc>https://docs.niklascfw.de/switch/nachher/auto_rcm_aktivieren/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/vorbereitung/voraussetzungen/serial_check/rcm-methode/</loc>
@@ -73,15 +77,19 @@
     <lastmod>2026-06-11T01:01:34Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/nachher/auto_rcm_aktivieren/</loc>
-    <lastmod>2026-08-19T20:53:53Z</lastmod>
-  </url>
-  <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/spiele/sphaira_games_und_updates_aus_der_ofw_dumpen/</loc>
-    <lastmod>2026-10-26T22:18:53Z</lastmod>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/vorbereitung/voraussetzungen/serial_check/rcm-methode/payload_laden/</loc>
+    <lastmod>2026-06-11T01:01:34Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/nachher/autoboot_aktivieren/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/vorbereitung/voraussetzungen/serial_check/modchip/</loc>
     <lastmod>2026-06-11T01:01:34Z</lastmod>
   </url>
   <url>
@@ -89,24 +97,12 @@
     <lastmod>2026-12-26T01:13:02Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/nachher/autoboot_aktivieren/</loc>
-    <lastmod>2026-07-21T10:46:06Z</lastmod>
-  </url>
-  <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/customization/title_override/</loc>
     <lastmod>2026-07-21T11:35:14Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/vorbereitung/voraussetzungen/serial_check/modchip/</loc>
-    <lastmod>2026-06-11T01:01:34Z</lastmod>
-  </url>
-  <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/erweiterte-systeme/android-und-linux-installieren-ultrahand/</loc>
-    <lastmod>2026-12-26T01:13:02Z</lastmod>
-  </url>
-  <url>
-    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/</loc>
-    <lastmod>2026-12-05T12:00:59Z</lastmod>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/erweiterte-systeme/retroarch_install/</loc>
@@ -121,12 +117,20 @@
     <lastmod>2026-07-21T11:35:14Z</lastmod>
   </url>
   <url>
+    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/dumpnx/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
+  </url>
+  <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/erweiterte-systeme/lakka_install/</loc>
-    <lastmod>2026-12-26T01:13:02Z</lastmod>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/system/emummc_downgrade/</loc>
-    <lastmod>2026-12-13T22:34:34Z</lastmod>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/updates/firmware-update/</loc>
@@ -141,12 +145,12 @@
     <lastmod>2026-07-21T11:35:14Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/fehlercodes/</loc>
-    <lastmod>2026-12-05T12:00:59Z</lastmod>
-  </url>
-  <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/spiele/ofw_to_emummc_guide/</loc>
     <lastmod>2026-08-18T18:25:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/fehlercodes/</loc>
+    <lastmod>2026-12-05T12:00:59Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/updates/omninx-update/</loc>
@@ -157,32 +161,20 @@
     <lastmod>2026-07-21T11:35:14Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/sphaira/</loc>
-    <lastmod>2026-07-21T11:35:14Z</lastmod>
-  </url>
-  <url>
-    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/ultrahand_cfwpack/</loc>
-    <lastmod>2026-12-14T20:03:46Z</lastmod>
-  </url>
-  <url>
-    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/system-boot/hekate_fix_archive_bits/</loc>
-    <lastmod>2026-07-21T12:01:16Z</lastmod>
-  </url>
-  <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/customization/theme_install/</loc>
     <lastmod>2026-12-05T12:00:59Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/hb_cfw_tools/</loc>
-    <lastmod>2026-12-05T12:00:59Z</lastmod>
+    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/dumpnx/probleme/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/startprobleme/</loc>
-    <lastmod>2026-12-05T12:00:59Z</lastmod>
+    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/sphaira/</loc>
+    <lastmod>2026-07-21T11:35:14Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/omni-migrate-other-pack/</loc>
-    <lastmod>2026-12-16T12:17:26Z</lastmod>
+    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/system-boot/hekate_fix_archive_bits/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/spiele/backups-installieren/</loc>
@@ -193,11 +185,23 @@
     <lastmod>2026-07-21T11:35:14Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/bequemlichkeit/</loc>
+    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/hb_cfw_tools/</loc>
     <lastmod>2026-12-05T12:00:59Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/system-boot/ultrahand_firmware/</loc>
+    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/ultrahand_cfwpack/</loc>
+    <lastmod>2026-12-14T20:03:46Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/startprobleme/</loc>
+    <lastmod>2026-12-05T12:00:59Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/omni-migrate-other-pack/</loc>
+    <lastmod>2026-12-16T12:17:26Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/bequemlichkeit/</loc>
     <lastmod>2026-12-05T12:00:59Z</lastmod>
   </url>
   <url>
@@ -205,40 +209,48 @@
     <lastmod>2026-07-09T13:22:26Z</lastmod>
   </url>
   <url>
+    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/dumpnx/spiele/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
+  </url>
+  <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/jksv/</loc>
     <lastmod>2026-07-21T11:35:14Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/system-boot/ultrahand_firmware/</loc>
+    <lastmod>2026-12-05T12:00:59Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/jksv_cloud/</loc>
     <lastmod>2026-07-21T11:35:14Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/sonstiges/</loc>
-    <lastmod>2026-12-05T12:00:59Z</lastmod>
-  </url>
-  <url>
     <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/ultrahand/</loc>
     <lastmod>2026-12-14T20:03:46Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/repairnx/sonstiges/</loc>
+    <lastmod>2026-12-05T12:00:59Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/fehlerbehebung/hardware/switch_macbook/</loc>
     <lastmod>2026-07-21T12:01:16Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/apps-tools/downloader/</loc>
-    <lastmod>2026-12-05T12:00:59Z</lastmod>
-  </url>
-  <url>
     <loc>https://docs.niklascfw.de/switch/overclocking/uebersicht/</loc>
     <lastmod>2026-12-26T01:13:02Z</lastmod>
   </url>
   <url>
-    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/system-boot/ldn_mitm/</loc>
+    <loc>https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/dumpnx/spielstaende/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/apps-tools/downloader/</loc>
     <lastmod>2026-12-05T12:00:59Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/fehlerbehebung/theme-visual/custom_theme/</loc>
-    <lastmod>2026-12-05T12:00:59Z</lastmod>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/overclocking/begrifflichkeiten/</loc>
@@ -253,8 +265,12 @@
     <lastmod>2026-07-21T12:01:16Z</lastmod>
   </url>
   <url>
+    <loc>https://docs.niklascfw.de/switch/fehlerbehebung/system-boot/ldn_mitm/</loc>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
+  </url>
+  <url>
     <loc>https://docs.niklascfw.de/switch/fehlerbehebung/system-boot/missioncontrol/</loc>
-    <lastmod>2026-12-05T12:00:59Z</lastmod>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/overclocking/installation/</loc>
@@ -290,6 +306,6 @@
   </url>
   <url>
     <loc>https://docs.niklascfw.de/switch/overclocking/problembehebung/</loc>
-    <lastmod>2026-06-18T09:54:38Z</lastmod>
+    <lastmod>2026-12-29T19:43:43Z</lastmod>
   </url>
 </urlset>

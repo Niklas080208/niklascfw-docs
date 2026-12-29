@@ -13,12 +13,12 @@ Wenn Inhalte auf der SD nach der Nutzung an macOS nicht mehr korrekt erkannt wer
 >>> Hekate öffnen
 Starte **Hekate** und tippe oben rechts auf **Close**.
 
-![Hekate Launch - Close|700x420](/images/switch/allgemein/hekate_launch_close.jpg)
+![Hekate Launch - Close|700x420](/images/switch/allgemein/hekate_launch_close.png)
 
 >>> Tools öffnen
 Wähle **Tools**.
 
-![Hekate Tools|700x420](/images/switch/allgemein/hekate_tools.jpg)
+![Hekate Tools|700x420](/images/switch/allgemein/hekate_tools.png)
 
 >>> Arch bit / RCM / Touch / Pkg1-2 öffnen
 Tippe unten rechts auf **Arch bit - RCM - Touch - Pkg1/2**.
