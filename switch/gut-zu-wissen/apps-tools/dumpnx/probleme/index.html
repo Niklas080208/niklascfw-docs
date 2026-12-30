@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851885057863">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851989220868">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="/assets/favicon.png" />
-    <link href="/resources/css/retype.css?v=4.6.0.851885057863" rel="stylesheet">
+    <link href="/resources/css/retype.css?v=4.6.0.851989220868" rel="stylesheet">
 
-    <script data-cfasync="false" src="/resources/js/config.js?v=4.6.0.851885057863" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="/resources/js/config.js?v=4.6.0.851989220868" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="/resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="/resources/js/lunr.js?v=4.6.0.851885057863" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="/resources/js/lunr.js?v=4.6.0.851989220868" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/css/toc-tree.css" />
     <link rel="stylesheet" href="/static/css/ref-cards.css" />
@@ -237,12 +237,19 @@
 <retype-table copy-text="| Meldung / Problem | Lösung |
 |---|---|
 | **Nintendo-Ordner gehoert nicht zu diesem MMC** | Die SD-Karte gehört zu einem anderen System. Es erscheinen nur Titel aus dem internen Speicher. Wähle das andere System oder lege die passende Karte ein. |
-| Spiel fehlt in der Liste | Prüfe, ob das richtige System (sysMMC / emuMMC) gewählt ist. Spiele, die nur als Modul eingelegt sind, erscheinen nicht. |
+| Spiel fehlt in der Liste | Prüfe, ob das richtige System (sysMMC / emuMMC) gewählt ist. Spiele, die nur auf einer eingelegten Cartridge sind, erscheinen nicht. |
+| **Cartridge erkannt** | DumpNX liest nur installierte Spiele: [Spiele auf Cartridge](spiele.md#spiele-auf-cartridge) |
 | Statt des Namens steht die Title-ID | [Namen und Icons](spiele.md#namen-und-icons) |
 | **unvollständig** / **Titel unvollstaendig** | Der Download oder die Installation ist nicht fertig. Spiel im System vollständig installieren. |
 | **Kein Ticket fuer diesen Titel auf dem NAND** | Das Ticket des eShop-Spiels fehlt. Spiel im System neu installieren bzw. herunterladen. |
 | `eticket_rsa_keypair` fehlt oder passt nicht | Der Dump funktioniert nur auf dieser Konsole. Keys mit Lockpick RCM neu dumpen, dann das Spiel erneut dumpen. |
-| **Nicht genug Platz auf der SD-Karte** | Platz schaffen, z. B. fertige Dumps aus `sd:/DumpNX/games` auf den PC verschieben |
+| **Nicht genug Platz auf der SD-Karte** | Platz schaffen, z. B. fertige Dumps aus `sd:/DumpNX` auf den PC verschieben |
+| **RomFS nur mit installiertem Spiel** / **Das Spiel zum Update fehlt** | Das Update-RomFS wird aus Spiel und Update zusammengesetzt. Installiere auch das Spiel vollständig. |
+| **ohne ExeFS** | DLC haben keine Programmdateien. Wähle **NSP** oder **RomFS**. |
+| **Dieser Titel hat kein RomFS** / **kein ExeFS** | Diesen Teil gibt es bei dem Titel nicht. Wähle ein anderes Format. |
+| **Das Spiel ist ohne Update unvollstaendig (sparse)** | Bei diesem Spiel liegt ein Teil der Daten im Update. Dumpe das **Update** als RomFS, es enthält alles. |
+| **Pruefsummen passen nicht** | Keys mit Lockpick RCM neu dumpen. Hilft das nicht, ist das Spiel beschädigt: im System neu installieren. |
+| **Format** / **Kompression noch nicht unterstuetzt** | Dieses Spiel kann DumpNX nicht als RomFS bzw. ExeFS dumpen. Nimm **NSP**. |
 | Dump ist ein Ordner statt einer Datei | Normal auf FAT32: [Ordner statt Datei bei über 4 GB](spiele.md#ordner-statt-datei-bei-über-4-gb) |
 | **Zu heiß: Pause** | Abwarten, der Dump läuft von selbst weiter |">
 <div class="table-wrapper scrollbar overflow-hidden">
@@ -260,7 +267,11 @@
 </tr>
 <tr>
 <td>Spiel fehlt in der Liste</td>
-<td>Prüfe, ob das richtige System (sysMMC / emuMMC) gewählt ist. Spiele, die nur als Modul eingelegt sind, erscheinen nicht.</td>
+<td>Prüfe, ob das richtige System (sysMMC / emuMMC) gewählt ist. Spiele, die nur auf einer eingelegten Cartridge sind, erscheinen nicht.</td>
+</tr>
+<tr>
+<td><strong>Cartridge erkannt</strong></td>
+<td>DumpNX liest nur installierte Spiele: <a href="/switch/gut-zu-wissen/apps-tools/dumpnx/spiele/#spiele-auf-cartridge">Spiele auf Cartridge</a></td>
 </tr>
 <tr>
 <td>Statt des Namens steht die Title-ID</td>
@@ -280,7 +291,31 @@
 </tr>
 <tr>
 <td><strong>Nicht genug Platz auf der SD-Karte</strong></td>
-<td>Platz schaffen, z. B. fertige Dumps aus <code translate="no" v-pre>sd:/DumpNX/games</code> auf den PC verschieben</td>
+<td>Platz schaffen, z. B. fertige Dumps aus <code translate="no" v-pre>sd:/DumpNX</code> auf den PC verschieben</td>
+</tr>
+<tr>
+<td><strong>RomFS nur mit installiertem Spiel</strong> / <strong>Das Spiel zum Update fehlt</strong></td>
+<td>Das Update-RomFS wird aus Spiel und Update zusammengesetzt. Installiere auch das Spiel vollständig.</td>
+</tr>
+<tr>
+<td><strong>ohne ExeFS</strong></td>
+<td>DLC haben keine Programmdateien. Wähle <strong>NSP</strong> oder <strong>RomFS</strong>.</td>
+</tr>
+<tr>
+<td><strong>Dieser Titel hat kein RomFS</strong> / <strong>kein ExeFS</strong></td>
+<td>Diesen Teil gibt es bei dem Titel nicht. Wähle ein anderes Format.</td>
+</tr>
+<tr>
+<td><strong>Das Spiel ist ohne Update unvollstaendig (sparse)</strong></td>
+<td>Bei diesem Spiel liegt ein Teil der Daten im Update. Dumpe das <strong>Update</strong> als RomFS, es enthält alles.</td>
+</tr>
+<tr>
+<td><strong>Pruefsummen passen nicht</strong></td>
+<td>Keys mit Lockpick RCM neu dumpen. Hilft das nicht, ist das Spiel beschädigt: im System neu installieren.</td>
+</tr>
+<tr>
+<td><strong>Format</strong> / <strong>Kompression noch nicht unterstuetzt</strong></td>
+<td>Dieses Spiel kann DumpNX nicht als RomFS bzw. ExeFS dumpen. Nimm <strong>NSP</strong>.</td>
 </tr>
 <tr>
 <td>Dump ist ein Ordner statt einer Datei</td>

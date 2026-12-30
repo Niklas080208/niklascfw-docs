@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851885057863">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851989220868">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Spiele dumpen</title>
     <meta name="title" content="Spiele dumpen">
-    <meta name="description" content="Installierte Switch-Spiele, Updates und DLC mit DumpNX als NSP auf die SD-Karte dumpen.">
+    <meta name="description" content="Installierte Switch-Spiele, Updates und DLC mit DumpNX als NSP, RomFS oder ExeFS auf die SD-Karte dumpen.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/dumpnx/spiele/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/dumpnx/spiele/">
     <meta property="og:title" content="Spiele dumpen">
-    <meta property="og:description" content="Installierte Switch-Spiele, Updates und DLC mit DumpNX als NSP auf die SD-Karte dumpen.">
+    <meta property="og:description" content="Installierte Switch-Spiele, Updates und DLC mit DumpNX als NSP, RomFS oder ExeFS auf die SD-Karte dumpen.">
     <meta property="og:image" content="https://docs.niklascfw.de/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-quelle.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -34,7 +34,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://docs.niklascfw.de/switch/gut-zu-wissen/apps-tools/dumpnx/spiele/">
     <meta name="twitter:title" content="Spiele dumpen">
-    <meta name="twitter:description" content="Installierte Switch-Spiele, Updates und DLC mit DumpNX als NSP auf die SD-Karte dumpen.">
+    <meta name="twitter:description" content="Installierte Switch-Spiele, Updates und DLC mit DumpNX als NSP, RomFS oder ExeFS auf die SD-Karte dumpen.">
     <meta name="twitter:image" content="https://docs.niklascfw.de/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-quelle.png">
     <meta name="twitter:image:alt" content="Spiele dumpen">
 
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="/assets/favicon.png" />
-    <link href="/resources/css/retype.css?v=4.6.0.851885057863" rel="stylesheet">
+    <link href="/resources/css/retype.css?v=4.6.0.851989220868" rel="stylesheet">
 
-    <script data-cfasync="false" src="/resources/js/config.js?v=4.6.0.851885057863" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="/resources/js/config.js?v=4.6.0.851989220868" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="/resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="/resources/js/lunr.js?v=4.6.0.851885057863" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="/resources/js/lunr.js?v=4.6.0.851989220868" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="/static/css/toc-tree.css" />
     <link rel="stylesheet" href="/static/css/ref-cards.css" />
@@ -192,8 +192,8 @@
 
                 <!-- Page content  -->
 <h1 id="spiele-dumpen">Spiele dumpen</h1>
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Installierte Switch-Spiele, Updates und DLC mit DumpNX als NSP auf die SD-Karte dumpen.</div>
-<p>DumpNX speichert installierte <strong>Spiele, Updates und DLC</strong> als NSP auf die SD-Karte. NAND und installierte Spiele werden dabei <strong>nur gelesen</strong>.</p>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Installierte Switch-Spiele, Updates und DLC mit DumpNX als NSP, RomFS oder ExeFS auf die SD-Karte dumpen.</div>
+<p>DumpNX speichert installierte <strong>Spiele, Updates und DLC</strong> auf die SD-Karte: als <strong>NSP</strong> zum Installieren oder als einzelne Dateien (<strong>RomFS</strong> und <strong>ExeFS</strong>), z. B. für Mods. NAND und installierte Spiele werden dabei <strong>nur gelesen</strong>.</p>
 <div class="flex mb-6">
     <div class="shrink-0 w-1.5 rounded-tl-lg rounded-bl-lg bg-callout-warning"></div>
     <div class="flex w-full py-4 border border-l-0 rounded-tr-lg rounded-br-lg doc-callout bg-callout-base-bg border-callout-base-border" role="alert">
@@ -209,7 +209,7 @@
             <h5>Voraussetzungen</h5>
 <ul>
 <li>Vollständige <code translate="no" v-pre>prod.keys</code> <strong>dieser</strong> Konsole (<a href="/switch/system-backup/prodkeys/">prod.keys dumpen</a>)</li>
-<li>Das Spiel ist <strong>installiert</strong>. Eingelegte Module liest DumpNX nicht.</li>
+<li>Das Spiel ist <strong>installiert</strong>. Eine eingelegte Cartridge liest DumpNX nicht (<doc-anchor-trigger to="#spiele-auf-cartridge">mehr dazu</doc-anchor-trigger>).</li>
 <li>Genug freier Platz auf der SD-Karte</li>
 </ul>
 <p>Dumpe nur Spiele, die du selbst besitzt.</p>
@@ -243,7 +243,11 @@
     <figcaption class="caption">Spieleliste</figcaption>
 </figure>
    </doc-step>
-   <doc-step id="inhalt-dumpen" step-number="4">
+   <doc-step id="format-wählen" step-number="4">
+      <template #title>Format wählen</template>
+<p>Oben steht das <strong>Format</strong>. Voreingestellt ist <strong>NSP</strong>. Jedes Antippen schaltet weiter: <strong>NSP → RomFS → ExeFS → RomFS + ExeFS</strong>. Was die Formate enthalten, steht unter <doc-anchor-trigger to="#romfs-und-exefs">RomFS und ExeFS</doc-anchor-trigger>.</p>
+   </doc-step>
+   <doc-step id="inhalt-dumpen" step-number="5">
       <template #title>Inhalt dumpen</template>
 <p>Tippe auf <strong>Spiel</strong>, <strong>Update</strong> oder ein <strong>DLC</strong>, um nur diesen Inhalt zu dumpen. <strong>Alle dumpen</strong> speichert alles nacheinander.</p>
 <figure class="content-center">
@@ -268,7 +272,7 @@
     </div>
 </div>
    </doc-step>
-   <doc-step id="warten" step-number="5">
+   <doc-step id="warten" step-number="6">
       <template #title>Warten</template>
 <p>Du siehst Fortschritt, Geschwindigkeit und Restzeit. <strong>Details</strong> zeigt das Protokoll, <strong>Abbrechen</strong> stoppt den Dump und löscht die unfertige Datei.</p>
 <figure class="content-center">
@@ -277,9 +281,9 @@
 </figure>
 <p>Wird die Konsole zu heiß, pausiert DumpNX und macht danach von selbst weiter.</p>
    </doc-step>
-   <doc-step id="ergebnis" step-number="6">
+   <doc-step id="ergebnis" step-number="7">
       <template #title>Ergebnis</template>
-<p>Bei <strong>Dump erfolgreich</strong> liegt die Datei in <code translate="no" v-pre>sd:/DumpNX/games</code>.</p>
+<p>Bei <strong>Dump erfolgreich</strong> ist alles gespeichert, ein NSP liegt in <code translate="no" v-pre>sd:/DumpNX/games</code>. Den Ordner nennt DumpNX auch im Ergebnis.</p>
 <figure class="content-center">
     <img src="/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-ergebnis.png" alt="Dump erfolgreich" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="700" height="394" />
     <figcaption class="caption">Dump erfolgreich</figcaption>
@@ -287,8 +291,124 @@
    </doc-step>
 </doc-steps>
 <hr>
+<h2 id="romfs-und-exefs">RomFS und ExeFS</h2>
+<retype-table copy-text="| Format | Inhalt | Verfügbar für |
+|---|---|---|
+| **NSP** | Installierbares Paket | Spiel, Update, DLC |
+| **RomFS** | Spieldateien wie Texturen, Musik und Texte | Spiel, Update, DLC |
+| **ExeFS** | Programmdateien (`main`, `rtld`, `sdk`, `main.npdm` …) | Spiel, Update |
+| **RomFS + ExeFS** | Beides nacheinander | Spiel, Update (DLC nur RomFS) |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Format</th>
+<th>Inhalt</th>
+<th>Verfügbar für</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NSP</strong></td>
+<td>Installierbares Paket</td>
+<td>Spiel, Update, DLC</td>
+</tr>
+<tr>
+<td><strong>RomFS</strong></td>
+<td>Spieldateien wie Texturen, Musik und Texte</td>
+<td>Spiel, Update, DLC</td>
+</tr>
+<tr>
+<td><strong>ExeFS</strong></td>
+<td>Programmdateien (<code translate="no" v-pre>main</code>, <code translate="no" v-pre>rtld</code>, <code translate="no" v-pre>sdk</code>, <code translate="no" v-pre>main.npdm</code> …)</td>
+<td>Spiel, Update</td>
+</tr>
+<tr>
+<td><strong>RomFS + ExeFS</strong></td>
+<td>Beides nacheinander</td>
+<td>Spiel, Update (DLC nur RomFS)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<figure class="content-center">
+    <img src="/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-format-romfs.png" alt="Format RomFS gewählt" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="700" height="394" />
+    <figcaption class="caption">Format RomFS gewählt</figcaption>
+</figure>
+<p>Jeder Titel bekommt einen eigenen Ordner. Beim Update steht dort die Title-ID des Updates, sie endet auf <code translate="no" v-pre>800</code>:</p>
+<div id="romfs-und-exefs-code-1" class="codeblock-wrapper"><doc-codeblock>
+<pre translate="no" class="language-none"><code v-pre class="language-none">sd:/DumpNX/romfs/&lt;Name&gt; [&lt;Title-ID&gt;]/
+sd:/DumpNX/exefs/&lt;Name&gt; [&lt;Title-ID&gt;]/</code></pre>
+</doc-codeblock></div>
+<figure class="content-center">
+    <img src="/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-ergebnis-romfs.png" alt="RomFS-Dump erfolgreich" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="700" height="394" />
+    <figcaption class="caption">RomFS-Dump erfolgreich</figcaption>
+</figure>
+<div class="flex mb-6">
+    <div class="shrink-0 w-1.5 rounded-tl-lg rounded-bl-lg bg-callout-tip"></div>
+    <div class="flex w-full py-4 border border-l-0 rounded-tr-lg rounded-br-lg doc-callout bg-callout-base-bg border-callout-base-border" role="alert">
+        <div class="flex items-center ml-4 h-7">
+            <svg xmlns="http://www.w3.org/2000/svg" class="block text-callout-tip" width="22" height="22" viewBox="0 0 24 24" role="presentation">
+                <g fill="currentColor"><g>
+                    <path d="M7.90625 2.15625C4.50944 2.15625 2.15625 4.58563 2.15625 7.54688C2.15625 8.96138 2.76575 9.88281 3.57075 10.8589L3.87837 11.2226C4.19894 11.6021 4.554 12.0218 4.84581 12.4416C5.25406 13.0324 5.61775 13.7296 5.7385 14.5834C5.76728 14.8608 5.68746 15.1386 5.51579 15.3583C5.34413 15.5781 5.09399 15.7228 4.8179 15.7621C4.5418 15.8013 4.26124 15.7321 4.03512 15.5689C3.809 15.4056 3.65493 15.1612 3.60525 14.8867C3.54775 14.4814 3.37094 14.1004 3.07338 13.6692C2.8306 13.3302 2.57055 13.0039 2.29425 12.6917C2.1735 12.5479 2.04556 12.397 1.909 12.2317C1.00769 11.1406 0 9.72613 0 7.54688C0 3.32062 3.39681 0 7.90625 0C12.4157 0 15.8125 3.32062 15.8125 7.54688C15.8125 9.72613 14.8048 11.1406 13.9035 12.2317C13.7669 12.397 13.639 12.5479 13.5183 12.6903C13.2207 13.0424 12.9677 13.3414 12.7406 13.6692C12.4416 14.1004 12.2662 14.4814 12.2087 14.8867C12.1557 15.1584 12.0003 15.3994 11.7747 15.5598C11.5492 15.7202 11.2706 15.7879 10.9965 15.7488C10.7225 15.7096 10.474 15.5667 10.3023 15.3496C10.1306 15.1325 10.0489 14.8577 10.074 14.582C10.1948 13.7296 10.5584 13.0324 10.9667 12.4416C11.2585 12.0218 11.6136 11.6021 11.9341 11.2226C12.0419 11.0961 12.1454 10.9739 12.2403 10.8589C13.0468 9.88281 13.6562 8.96138 13.6562 7.54688C13.6562 4.58563 11.3031 2.15625 7.90625 2.15625ZM4.67188 17.25H11.1406C11.4266 17.25 11.7008 17.3636 11.903 17.5658C12.1052 17.768 12.2188 18.0422 12.2188 18.3281C12.2188 18.6141 12.1052 18.8883 11.903 19.0905C11.7008 19.2927 11.4266 19.4062 11.1406 19.4062H4.67188C4.38594 19.4062 4.11171 19.2927 3.90953 19.0905C3.70734 18.8883 3.59375 18.6141 3.59375 18.3281C3.59375 18.0422 3.70734 17.768 3.90953 17.5658C4.11171 17.3636 4.38594 17.25 4.67188 17.25ZM5.03125 21.9219C5.03125 21.6359 5.14484 21.3617 5.34703 21.1595C5.54921 20.9573 5.82344 20.8438 6.10938 20.8438H9.70312C9.98906 20.8438 10.2633 20.9573 10.4655 21.1595C10.6677 21.3617 10.7812 21.6359 10.7812 21.9219C10.7812 22.2078 10.6677 22.482 10.4655 22.6842C10.2633 22.8864 9.98906 23 9.70312 23H6.10938C5.82344 23 5.54921 22.8864 5.34703 22.6842C5.14484 22.482 5.03125 22.2078 5.03125 21.9219Z" />
+                </g></g>
+            </svg>
+        </div>
+        <div class="pr-5 ml-3 w-full">
+            <h5>Spiel oder Update dumpen?</h5>
+<p>Für das <strong>RomFS auf dem aktuellen Stand</strong> dumpst du das <strong>Update</strong>. DumpNX setzt es mit dem Spiel zum vollständigen RomFS zusammen. Das Spiel muss dafür installiert sein. Das RomFS vom <strong>Spiel</strong> enthält den Stand ohne Update.</p>
+        </div>
+    </div>
+</div>
+<ul>
+<li><strong>Dateinamen:</strong> Zeichen, die auf der SD-Karte nicht erlaubt sind, werden zu <code translate="no" v-pre>_</code>. Unterscheiden sich zwei Namen nur in der Groß- und Kleinschreibung, bekommt der zweite ein <code translate="no" v-pre>~1</code>. Das Ergebnis zeigt, wie viele Namen angepasst wurden.</li>
+<li><strong>Dateien über 4 GB:</strong> Auf <strong>FAT32</strong> wird auch hier ein <doc-anchor-trigger to="#ordner-statt-datei-bei-%C3%BCber-4-gb">Ordner mit Teilen</doc-anchor-trigger> daraus. Für Mods ist <strong>exFAT</strong> oder das Zusammenfügen am PC praktischer.</li>
+<li><strong>Dauer:</strong> Spiele mit sehr vielen kleinen Dateien können länger dauern als ein NSP.</li>
+</ul>
+<hr>
+<h2 id="mehrere-spiele-auf-einmal">Mehrere Spiele auf einmal</h2>
+<doc-steps>
+   <doc-step id="auswahl-öffnen" step-number="1">
+      <template #title>Auswahl öffnen</template>
+<p>Tippe in der Spieleliste auf <strong>Mehrere</strong>.</p>
+   </doc-step>
+   <doc-step id="spiele-auswählen" step-number="2">
+      <template #title>Spiele auswählen</template>
+<p>Tippe die gewünschten Spiele an. Ein grüner Haken heißt ausgewählt, <strong>Alle</strong> wählt alle aus. Oben links stehen Anzahl und Größe.</p>
+<figure class="content-center">
+    <img src="/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-mehrere.png" alt="Mehrere Spiele auswählen" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="700" height="394" />
+    <figcaption class="caption">Mehrere Spiele auswählen</figcaption>
+</figure>
+   </doc-step>
+   <doc-step id="format-wählen-und-dumpen" step-number="3">
+      <template #title>Format wählen und dumpen</template>
+<p>Stelle das <strong>Format</strong> ein und tippe auf <strong>Dumpen</strong>. Von jedem Spiel werden <strong>Spiel, Update und DLC</strong> gedumpt. Unvollständige Inhalte lässt DumpNX aus.</p>
+   </doc-step>
+   <doc-step id="ergebnis-1" step-number="4">
+      <template #title>Ergebnis</template>
+<p>Das Ergebnis listet jeden Dump einzeln auf, <strong>Fehler stehen oben</strong>. Schlägt ein Dump fehl, macht DumpNX mit dem nächsten weiter.</p>
+<figure class="content-center">
+    <img src="/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-mehrere-ergebnis.png" alt="Ergebnis für mehrere Spiele" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="700" height="394" />
+    <figcaption class="caption">Ergebnis für mehrere Spiele</figcaption>
+</figure>
+   </doc-step>
+</doc-steps>
+<hr>
+<h2 id="spiele-auf-cartridge">Spiele auf Cartridge</h2>
+<p>DumpNX kann nicht direkt von der Cartridge dumpen. Steckt beim Öffnen der Spieleliste eine Cartridge, erscheint darüber ein Hinweis:</p>
+<figure class="content-center">
+    <img src="/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-cartridge.png" alt="Hinweis bei eingelegter Cartridge" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="700" height="394" />
+    <figcaption class="caption">Hinweis bei eingelegter Cartridge</figcaption>
+</figure>
+<ol>
+<li>Starte die CFW und installiere das Spiel von der Cartridge, z. B. mit <strong>DBI</strong>.</li>
+<li>Starte DumpNX und dumpe das installierte Spiel.</li>
+</ol>
+<p>Beim <strong>NSP</strong> stellt DumpNX den Original-Header der Cartridge wieder her.</p>
+<hr>
 <h2 id="dateien-und-ordner">Dateien und Ordner</h2>
-<p>Die Dumps heißen:</p>
+<p>Die NSP-Dumps heißen:</p>
 <div id="dateien-und-ordner-code-1" class="codeblock-wrapper"><doc-codeblock>
 <pre translate="no" class="language-none"><code v-pre class="language-none">sd:/DumpNX/games/&lt;Name&gt; [&lt;Title-ID&gt;][v&lt;Version&gt;][BASE|UPD|DLC].nsp</code></pre>
 </doc-codeblock></div>
@@ -306,12 +426,10 @@
 <hr>
 <h2 id="gut-zu-wissen">Gut zu wissen</h2>
 <h3 id="prüfung">Prüfung</h3>
-<p>Jede Inhaltsdatei wird beim Dumpen per <strong>SHA-256</strong> geprüft. Ist sie beschädigt, löscht DumpNX den Dump und meldet den Fehler. Ein Dump, der als erfolgreich gemeldet wird, ist also vollständig.</p>
+<p>Beim Dumpen werden alle Daten per <strong>SHA-256</strong> geprüft, bei RomFS und ExeFS gegen die Prüfsummen im Spiel. Ist etwas beschädigt, löscht DumpNX den Dump und meldet den Fehler. Ein Dump, der als erfolgreich gemeldet wird, ist also vollständig.</p>
 <h3 id="eshop-spiele">eShop-Spiele</h3>
 <p>eShop-Spiele sind mit einem <strong>persönlichen Ticket</strong> an Konsole und Account gebunden. DumpNX ersetzt es durch ein allgemeines Ticket <strong>ohne Geräte- und Account-ID</strong>. Das NSP lässt sich damit auf jeder Konsole mit <strong>Sigpatches</strong> installieren.</p>
 <p>Dafür braucht DumpNX den <code translate="no" v-pre>eticket_rsa_keypair</code> aus deiner <code translate="no" v-pre>prod.keys</code>. Fehlt er oder passt er nicht zur Konsole, bleibt das persönliche Ticket im Dump. Das NSP funktioniert dann nur auf <strong>dieser</strong> Konsole <strong>und enthält weiterhin deine Geräte- und Account-ID</strong>.</p>
-<h3 id="vom-modul-installierte-spiele">Vom Modul installierte Spiele</h3>
-<p>Wurde ein Spiel vom Modul installiert, stellt DumpNX den Original-Header des Moduls wieder her.</p>
 <h3 id="namen-und-icons">Namen und Icons</h3>
 <p>Namen und Icons kommen aus den Spielen selbst. Lässt sich ein Name nicht lesen, steht dort die <strong>Title-ID</strong>. Dann hilft eines davon:</p>
 <ul>

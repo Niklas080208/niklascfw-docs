@@ -1,9 +1,9 @@
 # DumpNX
 
-**DumpNX** ist ein Payload für hekate. Er dumpt deine installierten **Spiele, Updates und DLC als NSP** und **sichert, überträgt und spielt Spielstände zurück**. Alles läuft direkt an der Konsole, ohne PC und ohne dass die CFW gestartet sein muss.
+**DumpNX** ist ein Payload für hekate. Er dumpt deine installierten **Spiele, Updates und DLC** (als NSP oder als einzelne Dateien) und **sichert, überträgt und spielt Spielstände zurück**. Alles läuft direkt an der Konsole, ohne PC und ohne dass die CFW gestartet sein muss.
 
 !!!info Version
-Diese Anleitung beschreibt **DumpNX 0.1.1**. Die Version steht oben links im Hauptmenü. Die Screenshots zeigen **Beispieldaten**, auf deiner Konsole stehen dort deine eigenen Spiele und Benutzer.
+Diese Anleitung beschreibt **DumpNX 0.2.0**. Die Version steht oben links im Hauptmenü. Die Screenshots zeigen **Beispieldaten**, auf deiner Konsole stehen dort deine eigenen Spiele und Benutzer.
 !!!
 
 ---
@@ -13,6 +13,8 @@ Diese Anleitung beschreibt **DumpNX 0.1.1**. Die Version steht oben links im Hau
 | Bereich | Funktion | Wofür |
 |---|---|---|
 | Spiele | [Spiele, Updates und DLC dumpen](spiele.md) | Installierte Titel als NSP auf die SD-Karte speichern |
+| | [RomFS und ExeFS](spiele.md#romfs-und-exefs) | Spiel- und Programmdateien einzeln speichern, z. B. für Mods |
+| | [Mehrere Spiele](spiele.md#mehrere-spiele-auf-einmal) | Mehrere Spiele auswählen und nacheinander dumpen |
 | Spielstände | [Sichern](spielstaende.md#spielstände-sichern) | Spielstände aus sysMMC oder emuMMC auf die SD-Karte sichern |
 | | [Übertragen](spielstaende.md#spielstände-übertragen) | Spielstände direkt zwischen sysMMC und emuMMC kopieren |
 | | [Zurückspielen](spielstaende.md#sicherung-zurückspielen) | Eine frühere Sicherung wiederherstellen |
@@ -42,6 +44,10 @@ Für das **emuMMC** muss außerdem eines eingerichtet sein (`sd:/emuMMC/emummc.i
 
 +++ Mit OmniNX
 DumpNX ist ab **OmniNX 2.3.2** in **allen Varianten** (Light, Standard und OC) enthalten. Du musst nichts herunterladen.
+
+!!!info DumpNX 0.2.0
+OmniNX 2.3.2 enthält noch **DumpNX 0.1.1**, also ohne RomFS, ExeFS und Mehrfachauswahl. Die neue Version bekommst du auf der Konsole im **OmniNX Downloader** unter **Systeme & Payloads → Payloads**. Am PC lädst du `DumpNX.bin` aus dem [neuesten Release](https://git.niklascfw.de/OmniNX/DumpNX/releases) und ersetzt damit die Datei in `sd:/bootloader/payloads/`.
+!!!
 +++ Ohne OmniNX
 1. Lade `DumpNX.bin` aus dem neuesten Release: [DumpNX auf git.niklascfw.de](https://git.niklascfw.de/OmniNX/DumpNX/releases)
 2. Kopiere die Datei nach `sd:/bootloader/payloads/`.
@@ -102,7 +108,9 @@ DumpNX ist **deutsch**, wenn deine Konsole auf Deutsch eingestellt ist, sonst en
 
 | Ordner | Inhalt |
 |---|---|
-| `sd:/DumpNX/games/` | Gedumpte Spiele, Updates und DLC |
+| `sd:/DumpNX/games/` | Gedumpte Spiele, Updates und DLC als NSP |
+| `sd:/DumpNX/romfs/` | Spieldateien (RomFS), ein Ordner pro Titel |
+| `sd:/DumpNX/exefs/` | Programmdateien (ExeFS), ein Ordner pro Titel |
 | `sd:/DumpNX/backup/` | Sicherungen zum **Zurückspielen** mit DumpNX |
 | `sd:/DumpNX/saves/` | Entpackte Spielstände, z. B. für JKSV oder Emulatoren |
 | `sd:/DumpNX/cache/` | Zwischengespeicherte Namen und Icons, kann gelöscht werden |

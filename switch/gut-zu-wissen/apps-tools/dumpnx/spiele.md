@@ -1,10 +1,10 @@
 # Spiele dumpen
 
-DumpNX speichert installierte **Spiele, Updates und DLC** als NSP auf die SD-Karte. NAND und installierte Spiele werden dabei **nur gelesen**.
+DumpNX speichert installierte **Spiele, Updates und DLC** auf die SD-Karte: als **NSP** zum Installieren oder als einzelne Dateien (**RomFS** und **ExeFS**), z. B. für Mods. NAND und installierte Spiele werden dabei **nur gelesen**.
 
 !!!warning Voraussetzungen
 - Vollständige `prod.keys` **dieser** Konsole ([prod.keys dumpen](/switch/system-backup/prodkeys.md))
-- Das Spiel ist **installiert**. Eingelegte Module liest DumpNX nicht.
+- Das Spiel ist **installiert**. Eine eingelegte Cartridge liest DumpNX nicht ([mehr dazu](#spiele-auf-cartridge)).
 - Genug freier Platz auf der SD-Karte
 
 Dumpe nur Spiele, die du selbst besitzt.
@@ -30,6 +30,9 @@ Die Liste zeigt, was zu jedem Spiel installiert ist (Update, DLC), wo es liegt u
 
 ![Spieleliste|700x394](/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-liste.png)
 
+>>> Format wählen
+Oben steht das **Format**. Voreingestellt ist **NSP**. Jedes Antippen schaltet weiter: **NSP → RomFS → ExeFS → RomFS + ExeFS**. Was die Formate enthalten, steht unter [RomFS und ExeFS](#romfs-und-exefs).
+
 >>> Inhalt dumpen
 Tippe auf **Spiel**, **Update** oder ein **DLC**, um nur diesen Inhalt zu dumpen. **Alle dumpen** speichert alles nacheinander.
 
@@ -47,16 +50,80 @@ Du siehst Fortschritt, Geschwindigkeit und Restzeit. **Details** zeigt das Proto
 Wird die Konsole zu heiß, pausiert DumpNX und macht danach von selbst weiter.
 
 >>> Ergebnis
-Bei **Dump erfolgreich** liegt die Datei in `sd:/DumpNX/games`.
+Bei **Dump erfolgreich** ist alles gespeichert, ein NSP liegt in `sd:/DumpNX/games`. Den Ordner nennt DumpNX auch im Ergebnis.
 
 ![Dump erfolgreich|700x394](/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-ergebnis.png)
 >>>
 
 ---
 
+## RomFS und ExeFS
+
+| Format | Inhalt | Verfügbar für |
+|---|---|---|
+| **NSP** | Installierbares Paket | Spiel, Update, DLC |
+| **RomFS** | Spieldateien wie Texturen, Musik und Texte | Spiel, Update, DLC |
+| **ExeFS** | Programmdateien (`main`, `rtld`, `sdk`, `main.npdm` …) | Spiel, Update |
+| **RomFS + ExeFS** | Beides nacheinander | Spiel, Update (DLC nur RomFS) |
+
+![Format RomFS gewählt|700x394](/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-format-romfs.png)
+
+Jeder Titel bekommt einen eigenen Ordner. Beim Update steht dort die Title-ID des Updates, sie endet auf `800`:
+
+```
+sd:/DumpNX/romfs/<Name> [<Title-ID>]/
+sd:/DumpNX/exefs/<Name> [<Title-ID>]/
+```
+
+![RomFS-Dump erfolgreich|700x394](/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-ergebnis-romfs.png)
+
+!!!tip Spiel oder Update dumpen?
+Für das **RomFS auf dem aktuellen Stand** dumpst du das **Update**. DumpNX setzt es mit dem Spiel zum vollständigen RomFS zusammen. Das Spiel muss dafür installiert sein. Das RomFS vom **Spiel** enthält den Stand ohne Update.
+!!!
+
+- **Dateinamen:** Zeichen, die auf der SD-Karte nicht erlaubt sind, werden zu `_`. Unterscheiden sich zwei Namen nur in der Groß- und Kleinschreibung, bekommt der zweite ein `~1`. Das Ergebnis zeigt, wie viele Namen angepasst wurden.
+- **Dateien über 4 GB:** Auf **FAT32** wird auch hier ein [Ordner mit Teilen](#ordner-statt-datei-bei-über-4-gb) daraus. Für Mods ist **exFAT** oder das Zusammenfügen am PC praktischer.
+- **Dauer:** Spiele mit sehr vielen kleinen Dateien können länger dauern als ein NSP.
+
+---
+
+## Mehrere Spiele auf einmal
+
+>>> Auswahl öffnen
+Tippe in der Spieleliste auf **Mehrere**.
+
+>>> Spiele auswählen
+Tippe die gewünschten Spiele an. Ein grüner Haken heißt ausgewählt, **Alle** wählt alle aus. Oben links stehen Anzahl und Größe.
+
+![Mehrere Spiele auswählen|700x394](/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-mehrere.png)
+
+>>> Format wählen und dumpen
+Stelle das **Format** ein und tippe auf **Dumpen**. Von jedem Spiel werden **Spiel, Update und DLC** gedumpt. Unvollständige Inhalte lässt DumpNX aus.
+
+>>> Ergebnis
+Das Ergebnis listet jeden Dump einzeln auf, **Fehler stehen oben**. Schlägt ein Dump fehl, macht DumpNX mit dem nächsten weiter.
+
+![Ergebnis für mehrere Spiele|700x394](/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-mehrere-ergebnis.png)
+>>>
+
+---
+
+## Spiele auf Cartridge
+
+DumpNX kann nicht direkt von der Cartridge dumpen. Steckt beim Öffnen der Spieleliste eine Cartridge, erscheint darüber ein Hinweis:
+
+![Hinweis bei eingelegter Cartridge|700x394](/images/switch/gut-zu-wissen/apps-tools/dumpnx/spiele-cartridge.png)
+
+1. Starte die CFW und installiere das Spiel von der Cartridge, z. B. mit **DBI**.
+2. Starte DumpNX und dumpe das installierte Spiel.
+
+Beim **NSP** stellt DumpNX den Original-Header der Cartridge wieder her.
+
+---
+
 ## Dateien und Ordner
 
-Die Dumps heißen:
+Die NSP-Dumps heißen:
 
 ```
 sd:/DumpNX/games/<Name> [<Title-ID>][v<Version>][BASE|UPD|DLC].nsp
@@ -82,17 +149,13 @@ copy /b 00+01+02 spiel.nsp
 
 ### Prüfung
 
-Jede Inhaltsdatei wird beim Dumpen per **SHA-256** geprüft. Ist sie beschädigt, löscht DumpNX den Dump und meldet den Fehler. Ein Dump, der als erfolgreich gemeldet wird, ist also vollständig.
+Beim Dumpen werden alle Daten per **SHA-256** geprüft, bei RomFS und ExeFS gegen die Prüfsummen im Spiel. Ist etwas beschädigt, löscht DumpNX den Dump und meldet den Fehler. Ein Dump, der als erfolgreich gemeldet wird, ist also vollständig.
 
 ### eShop-Spiele
 
 eShop-Spiele sind mit einem **persönlichen Ticket** an Konsole und Account gebunden. DumpNX ersetzt es durch ein allgemeines Ticket **ohne Geräte- und Account-ID**. Das NSP lässt sich damit auf jeder Konsole mit **Sigpatches** installieren.
 
 Dafür braucht DumpNX den `eticket_rsa_keypair` aus deiner `prod.keys`. Fehlt er oder passt er nicht zur Konsole, bleibt das persönliche Ticket im Dump. Das NSP funktioniert dann nur auf **dieser** Konsole **und enthält weiterhin deine Geräte- und Account-ID**.
-
-### Vom Modul installierte Spiele
-
-Wurde ein Spiel vom Modul installiert, stellt DumpNX den Original-Header des Moduls wieder her.
 
 ### Namen und Icons
 
